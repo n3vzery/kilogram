@@ -500,10 +500,49 @@ int PeerBadge::drawPremiumEmojiStatus(
 	return iconw - 4 * _emojiStatus->skip;
 }
 
-// AyuGram includes
-#include "ayu/ui/ayu_userpic.h"
+int PeerBadge::drawExteraCustom(
+		QPainter &p,
+		const Descriptor &descriptor) {
+	const auto peer = descriptor.peer;
+	const auto id = getCustomBadge(getBareID(peer)).emojiStatusId;
+	const auto rectForName = descriptor.rectForName;
+	const auto iconw = descriptor.premium->width();
+	const auto iconx = rectForName.x()
+		+ std::min(descriptor.nameWidth, rectForName.width() - iconw);
+	const auto icony = rectForName.y();
+	if (!_exteraCustomStatus) {
+		_exteraCustomStatus = std::make_unique<EmojiStatus>();
+		const auto size = st::emojiSize;
+		const auto emoji = Ui::Text::AdjustCustomEmojiSize(size);
+		_exteraCustomStatus->skip = (size - emoji) / 2;
+	}
+	if (_exteraCustomStatus->id != id) {
+		using namespace Ui::Text;
+		auto &manager = peer->session().data().customEmojiManager();
+		_exteraCustomStatus->id = id;
+		_exteraCustomStatus->emoji = MakeWrappedEmoji<LimitedLoopsEmoji>(
+			manager.create(
+				Data::EmojiStatusCustomId(id),
+				descriptor.customEmojiRepaint),
+			kPlayStatusLimit);
+	}
+	if (!_exteraCustomStatus->emoji) {
+		return 0;
+	}
+	_exteraCustomStatus->emoji->paint(p, {
+		.textColor = (*descriptor.premiumFg)->c,
+		.now = descriptor.now,
+		.position = QPoint(
+			iconx - 2 * _exteraCustomStatus->skip,
+			icony + _exteraCustomStatus->skip),
+		.paused = descriptor.paused || On(PowerSaving::kEmojiStatus),
+	});
+	return iconw - 4 * _exteraCustomStatus->skip;
+}
 
-#include <QtGui/QPainter>
+int PeerBadge::drawPremiumStar(
+		QPainter &p,
+		const Descriptor &descriptor) {
 	const auto rectForName = descriptor.rectForName;
 	const auto iconw = descriptor.premium->width();
 	const auto iconx = rectForName.x()
@@ -514,7 +553,7 @@ int PeerBadge::drawPremiumEmojiStatus(
 	return iconw;
 }
 
-int PeerBadge::drawExteraOfficial(Painter &p, const Descriptor &descriptor) {
+int PeerBadge::drawExteraOfficial(QPainter &p, const Descriptor &descriptor) {
 	const auto iconw = descriptor.exteraOfficial->width();
 	const auto rectForName = descriptor.rectForName;
 	const auto nameWidth = descriptor.nameWidth;
@@ -526,7 +565,7 @@ int PeerBadge::drawExteraOfficial(Painter &p, const Descriptor &descriptor) {
 	return iconw;
 }
 
-int PeerBadge::drawExteraSupporter(Painter &p, const Descriptor &descriptor) {
+int PeerBadge::drawExteraSupporter(QPainter &p, const Descriptor &descriptor) {
 	const auto iconw = descriptor.exteraSupporter->width();
 	const auto rectForName = descriptor.rectForName;
 	const auto nameWidth = descriptor.nameWidth;
