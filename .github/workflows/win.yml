@@ -161,8 +161,8 @@ jobs:
             !${{ env.LibrariesPath }}\[qQ]t[_-]*
             ${{ env.LibrariesPath }}\cache_keys\*
             !${{ env.LibrariesPath }}\cache_keys\[qQ]t[_-]*
-          key: ${{ runner.OS }}-x64-libs-v2-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
-          restore-keys: ${{ runner.OS }}-x64-libs-v2-
+          key: ${{ runner.OS }}-x64-libs-v3-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
+          restore-keys: ${{ runner.OS }}-x64-libs-v3-
 
       - name: Qt cache.
         id: cache-qt
@@ -171,8 +171,8 @@ jobs:
           path: |
             ${{ env.LibrariesPath }}\[qQ]t[_-]*
             ${{ env.LibrariesPath }}\cache_keys\[qQ]t[_-]*
-          key: ${{ runner.OS }}-x64-qt-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
-          restore-keys: ${{ runner.OS }}-x64-qt-
+          key: ${{ runner.OS }}-x64-qt-v2-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
+          restore-keys: ${{ runner.OS }}-x64-qt-v2-
 
       - name: Prune stale Qt builds.
         shell: powershell
@@ -222,10 +222,13 @@ jobs:
         run: |
           set CARGO_INCREMENTAL=0
           if "${{ env.CMAKE_CONFIG }}" == "Debug" (
-            %TBUILD%\%REPO_NAME%\Telegram\build\prepare\win.bat skip-release silent
+            %TBUILD%\%REPO_NAME%\Telegram\build\prepare\win.bat skip-release silent > "%GITHUB_WORKSPACE%\libraries-output.log" 2>&1
           ) else (
-            %TBUILD%\%REPO_NAME%\Telegram\build\prepare\win.bat silent
+            %TBUILD%\%REPO_NAME%\Telegram\build\prepare\win.bat silent > "%GITHUB_WORKSPACE%\libraries-output.log" 2>&1
           )
+          set RC=%ERRORLEVEL%
+          type "%GITHUB_WORKSPACE%\libraries-output.log"
+          exit /b %RC%
 
       - name: Free up some disk space.
         if: always()
@@ -258,7 +261,7 @@ jobs:
             !${{ env.LibrariesPath }}\[qQ]t[_-]*
             ${{ env.LibrariesPath }}\cache_keys\*
             !${{ env.LibrariesPath }}\cache_keys\[qQ]t[_-]*
-          key: ${{ runner.OS }}-x64-libs-v2-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
+          key: ${{ runner.OS }}-x64-libs-v3-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
 
       - name: Save Qt cache.
         if: always()
@@ -267,7 +270,7 @@ jobs:
           path: |
             ${{ env.LibrariesPath }}\[qQ]t[_-]*
             ${{ env.LibrariesPath }}\cache_keys\[qQ]t[_-]*
-          key: ${{ runner.OS }}-x64-qt-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
+          key: ${{ runner.OS }}-x64-qt-v2-${{ env.CMAKE_CONFIG }}-${{ env.CACHE_KEY }}
 
       - name: KiloGram build.
         if: env.ONLY_CACHE == 'false'
@@ -298,13 +301,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           LOG="${GITHUB_WORKSPACE//\\//}/build-output.log"
+          [ -f "$LOG" ] || LOG="${GITHUB_WORKSPACE//\\//}/libraries-output.log"
           [ -f "$LOG" ] || exit 0
           OUT="$RUNNER_TEMP/ci-error-log.txt"
           {
             echo "workflow: $GITHUB_WORKFLOW ref: $GITHUB_REF sha: $GITHUB_SHA run: $GITHUB_RUN_ID"
             echo "=== first errors ==="
-            grep -n -i -E "error:|error C[0-9]+|fatal error|FAILED:" "$LOG" | head -20 || true
-            FIRST=$(grep -n -i -E "error:|error C[0-9]+|fatal error|FAILED:" "$LOG" | head -1 | cut -d: -f1 || true)
+            grep -n -i -E "error:|error C[0-9]+|fatal error|FAILED" "$LOG" | head -20 || true
+            FIRST=$(grep -n -i -E "error:|error C[0-9]+|fatal error|FAILED" "$LOG" | head -1 | cut -d: -f1 || true)
             if [ -n "$FIRST" ]; then
               START=$((FIRST > 40 ? FIRST - 40 : 1))
               echo "=== log lines $START-$((FIRST + 120)) ==="
