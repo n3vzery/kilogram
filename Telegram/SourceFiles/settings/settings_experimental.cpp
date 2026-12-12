@@ -515,6 +515,7 @@ Button *AddExperimentalHeader(
 
 PreviewRow SetupExperimental(
 		not_null<Window::Controller*> window,
+		not_null<Window::SessionController*> controller,
 		not_null<Ui::VerticalLayout*> container,
 		rpl::producer<> reloadOptionsRequests,
 		rpl::producer<QString> query,
@@ -717,6 +718,7 @@ PreviewRow Experimental::BuildPreview(
 	}
 	return SetupExperimental(
 		&controller->window(),
+		controller,
 		container,
 		rpl::never<>(),
 		rpl::single(QString()),
