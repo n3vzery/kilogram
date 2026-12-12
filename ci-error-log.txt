@@ -1,129 +1,227 @@
-workflow: Linux. ref: refs/pull/3/merge sha: 494af2a527bb864e849d10074c1906e599f1d99d run: 48984438627
+workflow: Linux. ref: refs/pull/3/merge sha: 49784084e982606407970be70261d99fe30a401f run: 49016948920
 === first errors ===
-3598:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o 
-3601:/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:632:25: error: ‘controller’ was not declared in this scope
-3605:/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:805:27: error: could not convert ‘((Settings::Experimental*)this)->Settings::Experimental::Settings::Section<Settings::Experimental>.Settings::Section<Settings::Experimental>::Settings::AbstractSection.Settings::AbstractSection::controller()’ from ‘not_null<Window::SessionController*>’ to ‘not_null<Ui::VerticalLayout*>’
-=== log lines 3558-3718 ===
-[2751/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/posix/widget_stderr_posix.cpp.o
-[2752/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/notifications_manager_linux.cpp.o
-[2753/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/tray_linux.cpp.o
-[2754/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/main_window_linux.cpp.o
-[2755/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_file_utilities.cpp.o
-[2756/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_integration.cpp.o
-[2757/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/profile/profile_block_widget.cpp.o
-[2758/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/profile/profile_cover_drop_area.cpp.o
-[2759/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/widget_helper_linux.cpp.o
-[2760/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_overlay_widget.cpp.o
-[2761/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_away_message.cpp.o
-[2762/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_greeting.cpp.o
-[2763/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chat_links.cpp.o
-[2764/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chat_intro.cpp.o
-[2765/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chatbots.cpp.o
-[2766/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_shortcut_messages.cpp.o
+3612:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o 
+3615:/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: error: no match for ‘operator*’ (operand type is ‘const Settings::Builder::SectionTitle’ {aka ‘const std::variant<gsl::not_null<const tr::phrase<>*>, QString>’})
+=== log lines 3572-3732 ===
+[2765/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_shortcut_messages.cpp.o
+[2766/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chatbots.cpp.o
 [2767/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_location.cpp.o
 [2768/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email.cpp.o
-[2769/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_quick_replies.cpp.o
-[2770/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_hint.cpp.o
-[2771/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email_confirm.cpp.o
-[2772/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_recipients_helper.cpp.o
-[2773/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email.cpp.o
-[2774/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_start.cpp.o
-[2775/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_input.cpp.o
+[2769/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_hint.cpp.o
+[2770/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_quick_replies.cpp.o
+[2771/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_recipients_helper.cpp.o
+[2772/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email_confirm.cpp.o
+[2773/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_start.cpp.o
+[2774/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email.cpp.o
+[2775/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_working_hours.cpp.o
 [2776/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email_confirm.cpp.o
 [2777/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_manage.cpp.o
-[2778/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_working_hours.cpp.o
+[2778/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_input.cpp.o
 [2779/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_step.cpp.o
 [2780/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_validate_icon.cpp.o
 [2781/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_blocked_peers.cpp.o
 [2782/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_active_sessions.cpp.o
 [2783/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_calls.cpp.o
 [2784/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_codes.cpp.o
-[2785/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_business.cpp.o
-[2786/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/detailed_settings_button.cpp.o
+[2785/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/detailed_settings_button.cpp.o
+[2786/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_business.cpp.o
 [2787/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_advanced.cpp.o
 [2788/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation_header.cpp.o
 [2789/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_chat.cpp.o
-[2790/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o
-FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o 
-/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/settings/settings_experimental.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: In lambda function:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:632:25: error: ‘controller’ was not declared in this scope
-  632 |                         controller,
-      |                         ^~~~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: In member function ‘void Settings::Experimental::setupContent()’:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:805:27: error: could not convert ‘((Settings::Experimental*)this)->Settings::Experimental::Settings::Section<Settings::Experimental>.Settings::Section<Settings::Experimental>::Settings::AbstractSection.Settings::AbstractSection::controller()’ from ‘not_null<Window::SessionController*>’ to ‘not_null<Ui::VerticalLayout*>’
-  805 |                 controller(),
-      |                 ~~~~~~~~~~^~
-      |                           |
-      |                           not_null<Window::SessionController*>
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: At global scope:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:312:11: warning: ‘Settings::{anonymous}::OptionRow Settings::{anonymous}::AddOption(gsl::not_null<Window::Controller*>, gsl::not_null<Window::SessionController*>, gsl::not_null<Ui::VerticalLayout*>, base::options::option<bool>&, rpl::producer<>, rpl::producer<>, rpl::producer<QString>, Fn<void(const QString&, gsl::not_null<QWidget*>)>)’ defined but not used [-Wunused-function]
-  312 | OptionRow AddOption(
-      |           ^~~~~~~~~
-[2791/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation.cpp.o
-[2792/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_global_ttl.cpp.o
-[2793/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_credits.cpp.o
+[2790/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation.cpp.o
+[2791/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_credits.cpp.o
+[2792/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o
+[2793/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_global_ttl.cpp.o
 [2794/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_folders.cpp.o
-[2795/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_credits_graphics.cpp.o
-ninja: build stopped: subcommand failed.
+[2795/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_intro.cpp.o
+[2796/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_local_storage.cpp.o
+[2797/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_local_passcode.cpp.o
+[2798/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_information.cpp.o
+[2799/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_recent_searches.cpp.o
+[2800/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_news.cpp.o
+[2801/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_main.cpp.o
+[2802/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_faq_suggestions.cpp.o
+[2803/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_news_hidden_channels.cpp.o
+[2804/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o
+FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o 
+/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/settings/settings_builder.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp
+/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp: In member function ‘QString Settings::Builder::BuildHelper::title() const’:
+/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: error: no match for ‘operator*’ (operand type is ‘const Settings::Builder::SectionTitle’ {aka ‘const std::variant<gsl::not_null<const tr::phrase<>*>, QString>’})
+  301 |         return (*_meta.title)(tr::now);
+      |                 ^~~~~~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: note: there are 25 candidates
+In file included from /opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:607,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/libs/json.hpp:184,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/ayu_settings.h:9,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/settings/settings_ayu_utils.h:9,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:29:
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 1: ‘template<class _Dom1, class _Dom2> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_Expr, _Dom1, _Dom2>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const _Expr<_Dom2, typename _Dom2::value_type>&)’
+  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 2: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_Constant, _Dom, typename _Dom::value_type>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const typename _Dom::value_type&)’
+  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 3: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Constant, std::_Expr, typename _Dom::value_type, _Dom>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const typename _Dom::value_type&, const _Expr<_Dom1, typename _Dom1::value_type>&)’
+  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 4: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_ValArray, _Dom, typename _Dom::value_type>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const valarray<typename _Dom::value_type>&)’
+  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 5: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_Expr, typename _Dom::value_type, _Dom>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const valarray<typename _Dom::value_type>&, const _Expr<_Dom1, typename _Dom1::value_type>&)’
+  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 6: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_ValArray, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const valarray<_Tp>&, const valarray<_Tp>&)’
+ 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 7: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_Constant, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const valarray<_Tp>&, const typename valarray<_Tp>::value_type&)’
+ 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 8: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Constant, std::_ValArray, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const typename valarray<_Tp>::value_type&, const valarray<_Tp>&)’
+ 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/local/include/QtCore/QMargins:1,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:49,
+                 from /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx:5,
+                 from <command-line>:
+/usr/local/include/QtCore/qmargins.h:187:27: note: candidate 9: ‘constexpr QMargins operator*(const QMargins&, int)’
+  187 | constexpr inline QMargins operator*(const QMargins &margins, int factor) noexcept
+      |                           ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:187:27: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtCore/qmargins.h:193:27: note: candidate 10: ‘constexpr QMargins operator*(int, const QMargins&)’
+  193 | constexpr inline QMargins operator*(int factor, const QMargins &margins) noexcept
+      |                           ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:193:27: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtCore/qmargins.h:199:27: note: candidate 11: ‘constexpr QMargins operator*(const QMargins&, qreal)’
+  199 | constexpr inline QMargins operator*(const QMargins &margins, qreal factor) noexcept
+      |                           ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:199:27: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtCore/qmargins.h:208:27: note: candidate 12: ‘constexpr QMargins operator*(qreal, const QMargins&)’
+  208 | constexpr inline QMargins operator*(qreal factor, const QMargins &margins) noexcept
+      |                           ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:208:27: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtCore/qmargins.h:459:28: note: candidate 13: ‘constexpr QMarginsF operator*(const QMarginsF&, qreal)’
+  459 | constexpr inline QMarginsF operator*(const QMarginsF &lhs, qreal rhs) noexcept
+      |                            ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:459:28: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtCore/qmargins.h:465:28: note: candidate 14: ‘constexpr QMarginsF operator*(qreal, const QMarginsF&)’
+  465 | constexpr inline QMarginsF operator*(qreal lhs, const QMarginsF &rhs) noexcept
+      |                            ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:465:28: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/local/include/QtGui/qimage.h:13,
+                 from /usr/local/include/QtGui/qpixmap.h:14,
+                 from /usr/local/include/QtGui/qicon.h:11,
+                 from /usr/local/include/QtGui/QIcon:1,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:60:
+/usr/local/include/QtGui/qtransform.h:334:15: note: candidate 15: ‘QPoint operator*(const QPoint&, const QTransform&)’
+  334 | inline QPoint operator*(const QPoint &p, const QTransform &m)
+      |               ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:334:15: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:336:16: note: candidate 16: ‘QPointF operator*(const QPointF&, const QTransform&)’
+  336 | inline QPointF operator*(const QPointF &p, const QTransform &m)
+      |                ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:336:16: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:338:15: note: candidate 17: ‘QLineF operator*(const QLineF&, const QTransform&)’
+  338 | inline QLineF operator*(const QLineF &l, const QTransform &m)
+      |               ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:338:15: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:340:14: note: candidate 18: ‘QLine operator*(const QLine&, const QTransform&)’
+  340 | inline QLine operator*(const QLine &l, const QTransform &m)
+      |              ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:340:14: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:342:17: note: candidate 19: ‘QPolygon operator*(const QPolygon&, const QTransform&)’
+  342 | inline QPolygon operator *(const QPolygon &a, const QTransform &m)
+      |                 ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:342:17: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:344:18: note: candidate 20: ‘QPolygonF operator*(const QPolygonF&, const QTransform&)’
+  344 | inline QPolygonF operator *(const QPolygonF &a, const QTransform &m)
+      |                  ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:344:18: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:346:16: note: candidate 21: ‘QRegion operator*(const QRegion&, const QTransform&)’
+  346 | inline QRegion operator *(const QRegion &r, const QTransform &m)
+      |                ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:346:16: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:349:19: note: candidate 22: ‘QTransform operator*(const QTransform&, qreal)’
+  349 | inline QTransform operator *(const QTransform &a, qreal n)
+      |                   ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:349:19: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/local/include/QtGui/QPainterPath:1,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:68:
+/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate 23: ‘QPainterPath operator*(const QPainterPath&, const QTransform&)’
+  310 | inline QPainterPath operator *(const QPainterPath &p, const QTransform &m)
+      |                     ^~~~~~~~
+/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:129:
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate 24: ‘CreditsAmount operator*(CreditsAmount, int64)’
+  171 | [[nodiscard]] inline CreditsAmount operator*(CreditsAmount a, int64 b) {
+      |                                    ^~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate expects 2 arguments, 1 provided
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate 25: ‘CreditsAmount operator*(int64, CreditsAmount)’
 === last 60 lines ===
-[2753/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/tray_linux.cpp.o
-[2754/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/main_window_linux.cpp.o
-[2755/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_file_utilities.cpp.o
-[2756/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_integration.cpp.o
-[2757/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/profile/profile_block_widget.cpp.o
-[2758/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/profile/profile_cover_drop_area.cpp.o
-[2759/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/linux/widget_helper_linux.cpp.o
-[2760/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/platform/platform_overlay_widget.cpp.o
-[2761/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_away_message.cpp.o
-[2762/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_greeting.cpp.o
-[2763/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chat_links.cpp.o
-[2764/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chat_intro.cpp.o
-[2765/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chatbots.cpp.o
-[2766/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_shortcut_messages.cpp.o
-[2767/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_location.cpp.o
-[2768/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email.cpp.o
-[2769/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_quick_replies.cpp.o
-[2770/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_hint.cpp.o
-[2771/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email_confirm.cpp.o
-[2772/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_recipients_helper.cpp.o
-[2773/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email.cpp.o
-[2774/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_start.cpp.o
-[2775/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_input.cpp.o
-[2776/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email_confirm.cpp.o
-[2777/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_manage.cpp.o
-[2778/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_working_hours.cpp.o
-[2779/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_step.cpp.o
-[2780/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_validate_icon.cpp.o
-[2781/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_blocked_peers.cpp.o
-[2782/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_active_sessions.cpp.o
-[2783/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_calls.cpp.o
-[2784/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_codes.cpp.o
-[2785/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_business.cpp.o
-[2786/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/detailed_settings_button.cpp.o
-[2787/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_advanced.cpp.o
-[2788/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation_header.cpp.o
-[2789/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_chat.cpp.o
-[2790/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o
-FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o 
-/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/settings/settings_experimental.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: In lambda function:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:632:25: error: ‘controller’ was not declared in this scope
-  632 |                         controller,
-      |                         ^~~~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: In member function ‘void Settings::Experimental::setupContent()’:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:805:27: error: could not convert ‘((Settings::Experimental*)this)->Settings::Experimental::Settings::Section<Settings::Experimental>.Settings::Section<Settings::Experimental>::Settings::AbstractSection.Settings::AbstractSection::controller()’ from ‘not_null<Window::SessionController*>’ to ‘not_null<Ui::VerticalLayout*>’
-  805 |                 controller(),
-      |                 ~~~~~~~~~~^~
-      |                           |
-      |                           not_null<Window::SessionController*>
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp: At global scope:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_experimental.cpp:312:11: warning: ‘Settings::{anonymous}::OptionRow Settings::{anonymous}::AddOption(gsl::not_null<Window::Controller*>, gsl::not_null<Window::SessionController*>, gsl::not_null<Ui::VerticalLayout*>, base::options::option<bool>&, rpl::producer<>, rpl::producer<>, rpl::producer<QString>, Fn<void(const QString&, gsl::not_null<QWidget*>)>)’ defined but not used [-Wunused-function]
-  312 | OptionRow AddOption(
-      |           ^~~~~~~~~
-[2791/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation.cpp.o
-[2792/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_global_ttl.cpp.o
-[2793/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_credits.cpp.o
-[2794/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_folders.cpp.o
-[2795/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_credits_graphics.cpp.o
+      |                            ^~~~~~~~
+/usr/local/include/QtCore/qmargins.h:465:28: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/local/include/QtGui/qimage.h:13,
+                 from /usr/local/include/QtGui/qpixmap.h:14,
+                 from /usr/local/include/QtGui/qicon.h:11,
+                 from /usr/local/include/QtGui/QIcon:1,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:60:
+/usr/local/include/QtGui/qtransform.h:334:15: note: candidate 15: ‘QPoint operator*(const QPoint&, const QTransform&)’
+  334 | inline QPoint operator*(const QPoint &p, const QTransform &m)
+      |               ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:334:15: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:336:16: note: candidate 16: ‘QPointF operator*(const QPointF&, const QTransform&)’
+  336 | inline QPointF operator*(const QPointF &p, const QTransform &m)
+      |                ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:336:16: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:338:15: note: candidate 17: ‘QLineF operator*(const QLineF&, const QTransform&)’
+  338 | inline QLineF operator*(const QLineF &l, const QTransform &m)
+      |               ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:338:15: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:340:14: note: candidate 18: ‘QLine operator*(const QLine&, const QTransform&)’
+  340 | inline QLine operator*(const QLine &l, const QTransform &m)
+      |              ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:340:14: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:342:17: note: candidate 19: ‘QPolygon operator*(const QPolygon&, const QTransform&)’
+  342 | inline QPolygon operator *(const QPolygon &a, const QTransform &m)
+      |                 ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:342:17: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:344:18: note: candidate 20: ‘QPolygonF operator*(const QPolygonF&, const QTransform&)’
+  344 | inline QPolygonF operator *(const QPolygonF &a, const QTransform &m)
+      |                  ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:344:18: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:346:16: note: candidate 21: ‘QRegion operator*(const QRegion&, const QTransform&)’
+  346 | inline QRegion operator *(const QRegion &r, const QTransform &m)
+      |                ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:346:16: note: candidate expects 2 arguments, 1 provided
+/usr/local/include/QtGui/qtransform.h:349:19: note: candidate 22: ‘QTransform operator*(const QTransform&, qreal)’
+  349 | inline QTransform operator *(const QTransform &a, qreal n)
+      |                   ^~~~~~~~
+/usr/local/include/QtGui/qtransform.h:349:19: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/local/include/QtGui/QPainterPath:1,
+                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:68:
+/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate 23: ‘QPainterPath operator*(const QPainterPath&, const QTransform&)’
+  310 | inline QPainterPath operator *(const QPainterPath &p, const QTransform &m)
+      |                     ^~~~~~~~
+/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate expects 2 arguments, 1 provided
+In file included from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:129:
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate 24: ‘CreditsAmount operator*(CreditsAmount, int64)’
+  171 | [[nodiscard]] inline CreditsAmount operator*(CreditsAmount a, int64 b) {
+      |                                    ^~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate expects 2 arguments, 1 provided
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate 25: ‘CreditsAmount operator*(int64, CreditsAmount)’
+  175 | [[nodiscard]] inline CreditsAmount operator*(int64 a, CreditsAmount b) {
+      |                                    ^~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate expects 2 arguments, 1 provided
+[2805/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_credits_graphics.cpp.o
+[2806/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_search.cpp.o
+[2807/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_notification_accounts.cpp.o
+[2808/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_notifications.cpp.o
+[2809/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_privacy_security.cpp.o
 ninja: build stopped: subcommand failed.
