@@ -61,7 +61,7 @@ int FormRow::countAvailableWidth() const {
 }
 
 void FormRow::paintEvent(QPaintEvent *e) {
-	Painter p(this);
+	QPainter p(this);
 
 	const auto ms = getms();
 	paintRipple(p, 0, 0, ms);

@@ -19,7 +19,7 @@ int MascotWidget::resizeGetHeight(int newWidth) {
 }
 
 void MascotWidget::paintEvent(QPaintEvent *e) {
-	Painter p(this);
+	QPainter p(this);
 
 	const auto image = AyuAssets::mascotImage();
 	if (image.isNull()) {
