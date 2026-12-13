@@ -33,7 +33,12 @@ constexpr auto kSecretPref = "ws_proxy_secret";
 constexpr auto kPreviousPref = "ws_proxy_previous";
 constexpr auto kAutoCheckedPref = "ws_proxy_auto_checked";
 constexpr auto kProbeInterval = crl::time(200);
-constexpr auto kMaxProbeAttempts = 30;
+// A slow first start (antivirus scanning the extracted binary)
+// can take far longer than the old 6 second window.
+constexpr auto kMaxProbeAttempts = 150;
+constexpr auto kWatchdogInterval = crl::time(5000);
+constexpr auto kRestartDelay = crl::time(1000);
+constexpr auto kMaxRestartAttempts = 4;
 
 [[nodiscard]] bool IsInRussia() {
 	if (QLocale::system().territory() == QLocale::Russia) {
@@ -118,6 +123,7 @@ public:
 		_enabled = enabled;
 		Core::App().settings().writePref<bool>(kEnabledPref, enabled);
 		if (enabled) {
+			_restartAttempts = 0;
 			savePrevious();
 			start();
 		} else {
@@ -149,10 +155,9 @@ public:
 
 	void shutdown() {
 		_probeTimer.cancel();
-		if (_probeSocket) {
-			auto socket = std::move(_probeSocket);
-			socket->deleteLater();
-		}
+		_watchdogTimer.cancel();
+		_restartTimer.cancel();
+		clearProbeSocket();
 		stopProcess();
 	}
 
@@ -249,10 +254,19 @@ private:
 	}
 
 	void applyProxy() {
+		_applied = true;
 		Core::App().setCurrentProxy(
 			wsProxyData(),
 			MTP::ProxyData::Settings::Enabled);
 		Local::writeSettings();
+	}
+
+	// On a restart, do not override a proxy the user picked
+	// manually while the toggle was on.
+	void applyProxyIfOurs() {
+		if (!_applied || isWsProxySelected()) {
+			applyProxy();
+		}
 	}
 
 	void restoreProxy() {
@@ -309,19 +323,35 @@ private:
 		return socket.waitForConnected(300);
 	}
 
+	void clearProbeSocket() {
+		if (!_probeSocket) {
+			return;
+		}
+		auto socket = std::move(_probeSocket);
+		socket->disconnect();
+		socket->deleteLater();
+	}
+
 	void start() {
-		if (_process) {
+		if (_process || _starting) {
 			return;
 		}
 		if (!storedSecret().isEmpty() && probePort()) {
-			applyProxy();
+			applyProxyIfOurs();
+			startWatchdog();
 			return;
 		}
+		startProcess();
+	}
+
+	void startProcess() {
 		const auto binary = ensureBinary();
 		if (binary.isEmpty()) {
-			revert(true);
+			scheduleRestartOrRevert();
 			return;
 		}
+		_starting = true;
+		clearProbeSocket();
 		_process = std::make_unique<QProcess>();
 		QObject::connect(
 			_process.get(),
@@ -348,11 +378,16 @@ private:
 	}
 
 	void probeOnce() {
-		if (_probeSocket) {
+		if (++_probeAttempts > kMaxProbeAttempts) {
+			// Alive for 30 seconds but never listened: replace it.
+			_probeTimer.cancel();
+			clearProbeSocket();
+			_starting = false;
+			stopProcess();
+			scheduleRestartOrRevert();
 			return;
 		}
-		if (++_probeAttempts > kMaxProbeAttempts) {
-			revert(true);
+		if (_probeSocket) {
 			return;
 		}
 		_probeSocket = std::make_unique<QTcpSocket>();
@@ -369,33 +404,115 @@ private:
 
 	void onProbeConnected() {
 		_probeTimer.cancel();
-		if (_probeSocket) {
-			auto socket = std::move(_probeSocket);
-			socket->deleteLater();
-		}
-		applyProxy();
+		clearProbeSocket();
+		_starting = false;
+		applyProxyIfOurs();
+		startWatchdog();
 	}
 
 	void onProbeFailed() {
-		if (_probeSocket) {
-			auto socket = std::move(_probeSocket);
-			socket->deleteLater();
+		clearProbeSocket();
+	}
+
+	// While enabled, keep checking the port so a dead listener
+	// (ours or a reused leftover) is restarted instead of
+	// leaving the toggle on with dead traffic.
+	void startWatchdog() {
+		_watchdogTimer.setCallback([this] { watchdogOnce(); });
+		_watchdogTimer.callEach(kWatchdogInterval);
+	}
+
+	void watchdogOnce() {
+		if (!_enabled.current() || _starting) {
+			return;
 		}
+		if (_probeSocket) {
+			// The previous probe never completed in a whole
+			// interval, so the listener is not accepting.
+			clearProbeSocket();
+			handleListenerLost();
+			return;
+		}
+		_probeSocket = std::make_unique<QTcpSocket>();
+		QObject::connect(
+			_probeSocket.get(),
+			&QTcpSocket::connected,
+			[this] { onWatchdogConnected(); });
+		QObject::connect(
+			_probeSocket.get(),
+			&QTcpSocket::errorOccurred,
+			[this](QAbstractSocket::SocketError) {
+				onWatchdogFailed();
+			});
+		_probeSocket->connectToHost(u"127.0.0.1"_q, kProxyPort);
+	}
+
+	void onWatchdogConnected() {
+		clearProbeSocket();
+		// Stable for a full interval: forget earlier failures.
+		_restartAttempts = 0;
+	}
+
+	void onWatchdogFailed() {
+		clearProbeSocket();
+		if (!_enabled.current() || _starting) {
+			return;
+		}
+		handleListenerLost();
+	}
+
+	void handleListenerLost() {
+		_watchdogTimer.cancel();
+		// A live process that stopped listening is hung;
+		// a reused leftover listener has no process at all.
+		// Either way the restart spawns our own process.
+		stopProcess();
+		scheduleRestartOrRevert();
 	}
 
 	void onProcessDied() {
 		if (_stopping || !_enabled.current()) {
 			return;
 		}
-		revert(true);
+		if (_process && _process->state() != QProcess::NotRunning) {
+			return;
+		}
+		_probeTimer.cancel();
+		_watchdogTimer.cancel();
+		clearProbeSocket();
+		_starting = false;
+		if (_process) {
+			auto process = std::move(_process);
+			process->disconnect();
+			process->deleteLater();
+		}
+		scheduleRestartOrRevert();
+	}
+
+	void scheduleRestartOrRevert() {
+		if (!_enabled.current()) {
+			return;
+		}
+		if (++_restartAttempts > kMaxRestartAttempts) {
+			revert(true);
+			return;
+		}
+		_restartTimer.setCallback([this] {
+			if (_enabled.current()) {
+				start();
+			}
+		});
+		_restartTimer.callOnce(kRestartDelay * _restartAttempts);
 	}
 
 	void revert(bool notify) {
 		_probeTimer.cancel();
-		if (_probeSocket) {
-			auto socket = std::move(_probeSocket);
-			socket->deleteLater();
-		}
+		_watchdogTimer.cancel();
+		_restartTimer.cancel();
+		clearProbeSocket();
+		_starting = false;
+		_applied = false;
+		_restartAttempts = 0;
 		stopProcess();
 		restoreProxy();
 		if (_enabled.current()) {
@@ -411,6 +528,7 @@ private:
 		if (!_process) {
 			return;
 		}
+		_process->disconnect();
 		if (_process->state() == QProcess::NotRunning) {
 			_process.reset();
 			return;
@@ -429,7 +547,12 @@ private:
 	std::unique_ptr<QProcess> _process;
 	std::unique_ptr<QTcpSocket> _probeSocket;
 	base::Timer _probeTimer;
+	base::Timer _watchdogTimer;
+	base::Timer _restartTimer;
 	int _probeAttempts = 0;
+	int _restartAttempts = 0;
+	bool _starting = false;
+	bool _applied = false;
 	bool _stopping = false;
 
 };
