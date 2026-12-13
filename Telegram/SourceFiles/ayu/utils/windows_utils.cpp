@@ -15,6 +15,8 @@
 #include <propvarutil.h>
 #include <ShlObj_core.h>
 
+#include <QtCore/QCoreApplication>
+
 void processIcon(QString shortcut, QString iconPath) {
 	if (!QFile::exists(shortcut)) {
 		return;
@@ -34,6 +36,28 @@ void processIcon(QString shortcut, QString iconPath) {
 			const auto shortcutPath = shortcut.toStdWString();
 
 			if (SUCCEEDED(pPersistFile->Load(shortcutPath.c_str(), STGM_READWRITE))) {
+				// Repair targets padded with trailing spaces or NBSP,
+				// which external installers sometimes write and which
+				// make Windows treat the shortcut as an unknown file.
+				WCHAR target[MAX_PATH] = { 0 };
+				if (SUCCEEDED(pShellLink->GetPath(
+						target,
+						MAX_PATH,
+						nullptr,
+						0))) {
+					const auto path = QString::fromWCharArray(target);
+					auto trimmed = path;
+					while (!trimmed.isEmpty()
+						&& trimmed.back().isSpace()) {
+						trimmed.chop(1);
+					}
+					const auto exe = QDir::toNativeSeparators(
+						QCoreApplication::applicationFilePath());
+					if (trimmed != path
+						&& !trimmed.compare(exe, Qt::CaseInsensitive)) {
+						pShellLink->SetPath(exe.toStdWString().c_str());
+					}
+				}
 				pShellLink->SetIconLocation(iconPath.toStdWString().c_str(), 0);
 				pPersistFile->Save(shortcutPath.c_str(), TRUE);
 			}
