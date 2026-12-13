@@ -1,227 +1,222 @@
-workflow: Linux. ref: refs/pull/3/merge sha: 49784084e982606407970be70261d99fe30a401f run: 49016948920
+workflow: Windows. ref: refs/heads/dev sha: 023ca2edd3638e1d44a501be5da9c89fccc2e762 run: 49063717870
 === first errors ===
-3612:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o 
-3615:/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: error: no match for ‘operator*’ (operand type is ‘const Settings::Builder::SectionTitle’ {aka ‘const std::variant<gsl::not_null<const tr::phrase<>*>, QString>’})
-=== log lines 3572-3732 ===
-[2765/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_shortcut_messages.cpp.o
-[2766/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_chatbots.cpp.o
-[2767/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_location.cpp.o
-[2768/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email.cpp.o
-[2769/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_hint.cpp.o
-[2770/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_quick_replies.cpp.o
-[2771/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_recipients_helper.cpp.o
-[2772/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_email_confirm.cpp.o
-[2773/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_start.cpp.o
-[2774/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email.cpp.o
-[2775/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/business/settings_working_hours.cpp.o
-[2776/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_login_email_confirm.cpp.o
-[2777/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_manage.cpp.o
-[2778/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_input.cpp.o
-[2779/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_step.cpp.o
-[2780/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/cloud_password/settings_cloud_password_validate_icon.cpp.o
-[2781/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_blocked_peers.cpp.o
-[2782/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_active_sessions.cpp.o
-[2783/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_calls.cpp.o
-[2784/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_codes.cpp.o
-[2785/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/detailed_settings_button.cpp.o
-[2786/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_business.cpp.o
-[2787/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_advanced.cpp.o
-[2788/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation_header.cpp.o
-[2789/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_chat.cpp.o
-[2790/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_dictation.cpp.o
-[2791/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_credits.cpp.o
-[2792/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_experimental.cpp.o
-[2793/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_global_ttl.cpp.o
-[2794/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_folders.cpp.o
-[2795/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_intro.cpp.o
-[2796/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_local_storage.cpp.o
-[2797/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_local_passcode.cpp.o
-[2798/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_information.cpp.o
-[2799/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_recent_searches.cpp.o
-[2800/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_news.cpp.o
-[2801/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_main.cpp.o
-[2802/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_faq_suggestions.cpp.o
-[2803/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_news_hidden_channels.cpp.o
-[2804/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o
-FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o 
-/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/settings/settings_builder.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_builder.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp: In member function ‘QString Settings::Builder::BuildHelper::title() const’:
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: error: no match for ‘operator*’ (operand type is ‘const Settings::Builder::SectionTitle’ {aka ‘const std::variant<gsl::not_null<const tr::phrase<>*>, QString>’})
-  301 |         return (*_meta.title)(tr::now);
-      |                 ^~~~~~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:301:17: note: there are 25 candidates
-In file included from /opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:607,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/libs/json.hpp:184,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/ayu_settings.h:9,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/settings/settings_ayu_utils.h:9,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/settings/settings_builder.cpp:29:
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 1: ‘template<class _Dom1, class _Dom2> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_Expr, _Dom1, _Dom2>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const _Expr<_Dom2, typename _Dom2::value_type>&)’
-  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 2: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_Constant, _Dom, typename _Dom::value_type>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const typename _Dom::value_type&)’
-  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 3: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Constant, std::_Expr, typename _Dom::value_type, _Dom>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const typename _Dom::value_type&, const _Expr<_Dom1, typename _Dom1::value_type>&)’
-  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 4: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Expr, std::_ValArray, _Dom, typename _Dom::value_type>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const _Expr<_Dom1, typename _Dom1::value_type>&, const valarray<typename _Dom::value_type>&)’
-  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate 5: ‘template<class _Dom> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_Expr, typename _Dom::value_type, _Dom>, typename std::__fun<std::__multiplies, typename _Dom1::value_type>::result_type> std::operator*(const valarray<typename _Dom::value_type>&, const _Expr<_Dom1, typename _Dom1::value_type>&)’
-  409 |     _DEFINE_EXPR_BINARY_OPERATOR(*, struct std::__multiplies)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/bits/valarray_after.h:409:5: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 6: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_ValArray, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const valarray<_Tp>&, const valarray<_Tp>&)’
- 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
-      | ^~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 7: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_ValArray, std::_Constant, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const valarray<_Tp>&, const typename valarray<_Tp>::value_type&)’
- 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
-      | ^~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate 8: ‘template<class _Tp> std::_Expr<std::__detail::_BinClos<std::__multiplies, std::_Constant, std::_ValArray, _Tp, _Tp>, typename std::__fun<std::__multiplies, _Tp>::result_type> std::operator*(const typename valarray<_Tp>::value_type&, const valarray<_Tp>&)’
- 1200 | _DEFINE_BINARY_OPERATOR(*, __multiplies)
-      | ^~~~~~~~~~~~~~~~~~~~~~~
-/opt/rh/gcc-toolset-15/root/usr/include/c++/15/valarray:1200:1: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/local/include/QtCore/QMargins:1,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:49,
-                 from /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx:5,
-                 from <command-line>:
-/usr/local/include/QtCore/qmargins.h:187:27: note: candidate 9: ‘constexpr QMargins operator*(const QMargins&, int)’
-  187 | constexpr inline QMargins operator*(const QMargins &margins, int factor) noexcept
-      |                           ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:187:27: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtCore/qmargins.h:193:27: note: candidate 10: ‘constexpr QMargins operator*(int, const QMargins&)’
-  193 | constexpr inline QMargins operator*(int factor, const QMargins &margins) noexcept
-      |                           ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:193:27: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtCore/qmargins.h:199:27: note: candidate 11: ‘constexpr QMargins operator*(const QMargins&, qreal)’
-  199 | constexpr inline QMargins operator*(const QMargins &margins, qreal factor) noexcept
-      |                           ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:199:27: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtCore/qmargins.h:208:27: note: candidate 12: ‘constexpr QMargins operator*(qreal, const QMargins&)’
-  208 | constexpr inline QMargins operator*(qreal factor, const QMargins &margins) noexcept
-      |                           ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:208:27: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtCore/qmargins.h:459:28: note: candidate 13: ‘constexpr QMarginsF operator*(const QMarginsF&, qreal)’
-  459 | constexpr inline QMarginsF operator*(const QMarginsF &lhs, qreal rhs) noexcept
-      |                            ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:459:28: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtCore/qmargins.h:465:28: note: candidate 14: ‘constexpr QMarginsF operator*(qreal, const QMarginsF&)’
-  465 | constexpr inline QMarginsF operator*(qreal lhs, const QMarginsF &rhs) noexcept
-      |                            ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:465:28: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/local/include/QtGui/qimage.h:13,
-                 from /usr/local/include/QtGui/qpixmap.h:14,
-                 from /usr/local/include/QtGui/qicon.h:11,
-                 from /usr/local/include/QtGui/QIcon:1,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:60:
-/usr/local/include/QtGui/qtransform.h:334:15: note: candidate 15: ‘QPoint operator*(const QPoint&, const QTransform&)’
-  334 | inline QPoint operator*(const QPoint &p, const QTransform &m)
-      |               ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:334:15: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:336:16: note: candidate 16: ‘QPointF operator*(const QPointF&, const QTransform&)’
-  336 | inline QPointF operator*(const QPointF &p, const QTransform &m)
-      |                ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:336:16: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:338:15: note: candidate 17: ‘QLineF operator*(const QLineF&, const QTransform&)’
-  338 | inline QLineF operator*(const QLineF &l, const QTransform &m)
-      |               ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:338:15: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:340:14: note: candidate 18: ‘QLine operator*(const QLine&, const QTransform&)’
-  340 | inline QLine operator*(const QLine &l, const QTransform &m)
-      |              ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:340:14: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:342:17: note: candidate 19: ‘QPolygon operator*(const QPolygon&, const QTransform&)’
-  342 | inline QPolygon operator *(const QPolygon &a, const QTransform &m)
-      |                 ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:342:17: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:344:18: note: candidate 20: ‘QPolygonF operator*(const QPolygonF&, const QTransform&)’
-  344 | inline QPolygonF operator *(const QPolygonF &a, const QTransform &m)
-      |                  ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:344:18: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:346:16: note: candidate 21: ‘QRegion operator*(const QRegion&, const QTransform&)’
-  346 | inline QRegion operator *(const QRegion &r, const QTransform &m)
-      |                ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:346:16: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:349:19: note: candidate 22: ‘QTransform operator*(const QTransform&, qreal)’
-  349 | inline QTransform operator *(const QTransform &a, qreal n)
-      |                   ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:349:19: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/local/include/QtGui/QPainterPath:1,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:68:
-/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate 23: ‘QPainterPath operator*(const QPainterPath&, const QTransform&)’
-  310 | inline QPainterPath operator *(const QPainterPath &p, const QTransform &m)
-      |                     ^~~~~~~~
-/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:129:
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate 24: ‘CreditsAmount operator*(CreditsAmount, int64)’
-  171 | [[nodiscard]] inline CreditsAmount operator*(CreditsAmount a, int64 b) {
-      |                                    ^~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate expects 2 arguments, 1 provided
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate 25: ‘CreditsAmount operator*(int64, CreditsAmount)’
+24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+3399:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\emoji_button_factory.cpp(126,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3402:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\vector(3806,74): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3405:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_base\base\flat_map.h(369,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3408:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\location_picker.cpp(77,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3413:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\deque(1099,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3416:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(465,2): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3419:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(192,42): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3426:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(673,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3429:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3372,70): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3432:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(860,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3460:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\expandable_peer_list.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\expandable_peer_list.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3462:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\dynamic_thumbnails.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\dynamic_thumbnails.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3463:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\chat_filters_tabs_strip.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\chat_filters_tabs_strip.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+=== log lines 1-144 ===
+The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
+The error=dev option is deprecated.  Use -Werror=author instead.
+-- Building for: Visual Studio 18 2026
+Version: 7.5.3
+-- The C compiler identification is MSVC 19.44.35230.0
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (uninitialized) at cmake/variables.cmake:45 (cmake_dependent_option):
+  uninitialized variable 'LINUX'
+Call Stack (most recent call first):
+  CMakeLists.txt:46 (include)
+
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Found ZLIB: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Release/zlibstatic.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Debug/zlibstaticd.lib (found version "1.3.2.1")
+-- Found WrapSystemZLIB: TRUE (found version "1.3.2.1")
+-- Using system ZLIB.
+-- Found WrapZLIB: TRUE (found version "1.3.2.1")
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Using Qt bundled PCRE2.
+-- Found WrapPCRE2: TRUE (found version "6.12.1")
+-- Found lcms version 2.20, C:/Users/runneradmin/TBuild/Libraries/win64/liblcms2/out/Release/src/liblcms2.a
+-- Using Qt bundled PNG.
+-- Found WrapPNG: TRUE (found version "6.12.1")
+-- Using Qt bundled Harfbuzz.
+-- Found WrapHarfbuzz: TRUE (found version "6.12.1")
+-- Using Qt bundled Freetype.
+-- Found WrapFreetype: TRUE (found version "6.12.1")
+-- Found WrapSystemJpeg: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Release/jpeg-static.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Debug/jpeg-static.lib (found version "80")
+-- Using system Jpeg.
+-- Found WrapJpeg: TRUE (found version "80")
+-- Found WrapWebP: C:/Users/runneradmin/TBuild/Libraries/win64/libwebp/src
+-- Found EGL: C:/Users/runneradmin/TBuild/Libraries/win64/tg_angle/include (found version "1.5")
+-- Found Python3: C:/Users/runneradmin/TBuild/kilogram/../ThirdParty/python/Scripts/python (found version "3.12.10") found components: Interpreter
+-- Found Git: C:/Program Files/Git/bin/git.exe (found version "2.56.1.windows.2")
+Resolved NuGet executable: C:/Users/runneradmin/TBuild/ThirdParty/NuGet/nuget.exe
+Feeds used:
+  https://api.nuget.org/v3/index.json
+  C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
+
+
+
+Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
+Gathering dependency information took 401 ms
+Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
+Resolving dependency information took 0 ms
+Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
+Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
+Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
+  GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
+  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 6ms
+Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
+Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
+Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
+Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
+Executing nuget actions took 1.49 sec
+-- Looking for include file endian.h
+-- Looking for include file endian.h - not found
+-- Looking for include file err.h
+-- Looking for include file err.h - not found
+-- Looking for include file signal.h
+-- Looking for include file signal.h - found
+-- Looking for include file sys/random.h
+-- Looking for include file sys/random.h - not found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - not found
+-- Looking for arc4random_buf
+-- Looking for arc4random_buf - not found
+-- Looking for asprintf
+-- Looking for asprintf - not found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - not found
+-- Looking for explicit_bzero
+-- Looking for explicit_bzero - not found
+-- Looking for freezero
+-- Looking for freezero - not found
+-- Looking for getline
+-- Looking for getline - not found
+-- Looking for getpagesize
+-- Looking for getpagesize - not found
+-- Looking for getrandom
+-- Looking for getrandom - not found
+-- Looking for memset_s
+-- Looking for memset_s - not found
+-- Looking for recallocarray
+-- Looking for recallocarray - not found
+-- Looking for strlcat
+-- Looking for strlcat - not found
+-- Looking for strlcpy
+-- Looking for strlcpy - not found
+-- Looking for strsep
+-- Looking for strsep - not found
+-- Looking for sysconf
+-- Looking for sysconf - not found
+-- Looking for timespecsub
+-- Looking for timespecsub - not found
+-- Looking for timingsafe_bcmp
+-- Looking for timingsafe_bcmp - not found
+-- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
+-- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
+-- Configuring done (29.6s)
+-- Generating done (2.6s)
+-- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/win_directx_helper/CMakeLists.txt
+  1>Generating scheme (td_scheme)
+  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1571: SyntaxWarning: invalid escape sequence '\g'
+    source = rrr1.sub('''bool MTPD\g<class>::is_noforwards() const {
+  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1577: SyntaxWarning: invalid escape sequence '\g'
+    source = rrr2.sub('''bool MTPD\g<class>::is_restricted() const {
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
+  win_directx_helper.cpp
+  win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
+  init.cpp
+  basic_tokenized_file.cpp
+  checked_utf8_string.cpp
+  clean_file.cpp
+  cpp_file.cpp
+  crl_common_fp_exceptions.cpp
+  crl_common_list.cpp
+  crl_common_on_main.cpp
 === last 60 lines ===
-      |                            ^~~~~~~~
-/usr/local/include/QtCore/qmargins.h:465:28: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/local/include/QtGui/qimage.h:13,
-                 from /usr/local/include/QtGui/qpixmap.h:14,
-                 from /usr/local/include/QtGui/qicon.h:11,
-                 from /usr/local/include/QtGui/QIcon:1,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:60:
-/usr/local/include/QtGui/qtransform.h:334:15: note: candidate 15: ‘QPoint operator*(const QPoint&, const QTransform&)’
-  334 | inline QPoint operator*(const QPoint &p, const QTransform &m)
-      |               ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:334:15: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:336:16: note: candidate 16: ‘QPointF operator*(const QPointF&, const QTransform&)’
-  336 | inline QPointF operator*(const QPointF &p, const QTransform &m)
-      |                ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:336:16: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:338:15: note: candidate 17: ‘QLineF operator*(const QLineF&, const QTransform&)’
-  338 | inline QLineF operator*(const QLineF &l, const QTransform &m)
-      |               ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:338:15: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:340:14: note: candidate 18: ‘QLine operator*(const QLine&, const QTransform&)’
-  340 | inline QLine operator*(const QLine &l, const QTransform &m)
-      |              ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:340:14: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:342:17: note: candidate 19: ‘QPolygon operator*(const QPolygon&, const QTransform&)’
-  342 | inline QPolygon operator *(const QPolygon &a, const QTransform &m)
-      |                 ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:342:17: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:344:18: note: candidate 20: ‘QPolygonF operator*(const QPolygonF&, const QTransform&)’
-  344 | inline QPolygonF operator *(const QPolygonF &a, const QTransform &m)
-      |                  ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:344:18: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:346:16: note: candidate 21: ‘QRegion operator*(const QRegion&, const QTransform&)’
-  346 | inline QRegion operator *(const QRegion &r, const QTransform &m)
-      |                ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:346:16: note: candidate expects 2 arguments, 1 provided
-/usr/local/include/QtGui/qtransform.h:349:19: note: candidate 22: ‘QTransform operator*(const QTransform&, qreal)’
-  349 | inline QTransform operator *(const QTransform &a, qreal n)
-      |                   ^~~~~~~~
-/usr/local/include/QtGui/qtransform.h:349:19: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/local/include/QtGui/QPainterPath:1,
-                 from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:68:
-/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate 23: ‘QPainterPath operator*(const QPainterPath&, const QTransform&)’
-  310 | inline QPainterPath operator *(const QPainterPath &p, const QTransform &m)
-      |                     ^~~~~~~~
-/usr/local/include/QtGui/qpainterpath.h:310:21: note: candidate expects 2 arguments, 1 provided
-In file included from /usr/src/tdesktop/Telegram/SourceFiles/stdafx.h:129:
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate 24: ‘CreditsAmount operator*(CreditsAmount, int64)’
-  171 | [[nodiscard]] inline CreditsAmount operator*(CreditsAmount a, int64 b) {
-      |                                    ^~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:171:36: note: candidate expects 2 arguments, 1 provided
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate 25: ‘CreditsAmount operator*(int64, CreditsAmount)’
-  175 | [[nodiscard]] inline CreditsAmount operator*(int64 a, CreditsAmount b) {
-      |                                    ^~~~~~~~
-/usr/src/tdesktop/Telegram/SourceFiles/core/credits_amount.h:175:36: note: candidate expects 2 arguments, 1 provided
-[2805/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_credits_graphics.cpp.o
-[2806/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/settings_search.cpp.o
-[2807/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_notification_accounts.cpp.o
-[2808/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_notifications.cpp.o
-[2809/3189] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/settings/sections/settings_privacy_security.cpp.o
-ninja: build stopped: subcommand failed.
+C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_base\base\flat_map.h(369,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/controls/silent_toggle.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\location_picker.cpp(77,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/controls/location_picker.cpp')
+  
+  emoji_fly_animation.cpp
+  field_rewrite_animation.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\deque(1099,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/controls/userpic_button.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(465,2): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/effects/field_rewrite_animation.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(192,42): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/effects/credits_graphics.cpp')
+  
+  message_sending_animation_controller.cpp
+  message_sending_history.cpp
+  message_sending_text_flight.cpp
+  peer_qr_colors_panel.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(673,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/effects/message_sending_text_flight.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3372,70): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/effects/message_sending_animation_controller.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(860,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/ui/effects/peer_qr_colors_panel.cpp')
+  
+  peer_qr_emoji_field.cpp
+  peer_qr_gift_field.cpp
+  peer_qr_gifts_panel.cpp
+  peer_qr_layer.cpp
+  peer_qr_panel.cpp
+  peer_qr_pill.cpp
+  peer_qr_surface.cpp
+  reaction_fly_animation.cpp
+  thanos_effect.cpp
+  thanos_effect_controller.cpp
+  thanos_effect_renderer.cpp
+  thanos_effect_session.cpp
+  send_action_animations.cpp
+  voice_once_particles.cpp
+  image.cpp
+  image_location.cpp
+  image_location_factory.cpp
+  image_opaque_bounds.cpp
+  format_song_document_name.cpp
+  expandable_peer_list.cpp
+  chat_filters_tabs_strip.cpp
+  peer_bubble.cpp
+  countryinput.cpp
+  dynamic_thumbnails.cpp
+  filter_icons.cpp
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\expandable_peer_list.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\expandable_peer_list.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  filter_icon_panel.cpp
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\dynamic_thumbnails.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\dynamic_thumbnails.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\chat_filters_tabs_strip.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\chat_filters_tabs_strip.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+cl : command line  error D8040: error creating or communicating with child process [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
