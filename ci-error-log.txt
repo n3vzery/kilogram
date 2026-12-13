@@ -1,19 +1,7 @@
-workflow: Windows. ref: refs/heads/dev sha: 023ca2edd3638e1d44a501be5da9c89fccc2e762 run: 49063717870
+workflow: Windows. ref: refs/heads/dev sha: bb559b75237a5881af7b35b94600df5118777b5e run: 49151231268
 === first errors ===
 24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
-3399:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\emoji_button_factory.cpp(126,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3402:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\vector(3806,74): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3405:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_base\base\flat_map.h(369,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3408:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\location_picker.cpp(77,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3413:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\deque(1099,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3416:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(465,2): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3419:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(192,42): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3426:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(673,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3429:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3372,70): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3432:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(860,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3460:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\expandable_peer_list.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\expandable_peer_list.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3462:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\dynamic_thumbnails.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\dynamic_thumbnails.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3463:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\chat_filters_tabs_strip.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\chat_filters_tabs_strip.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3564:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1068083,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
 === log lines 1-144 ===
 The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
 The error=dev option is deprecated.  Use -Werror=author instead.
@@ -75,19 +63,19 @@ Feeds used:
 
 
 Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
-Gathering dependency information took 401 ms
+Gathering dependency information took 416 ms
 Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
 Resolving dependency information took 0 ms
 Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
   GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
-  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 6ms
+  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 2ms
 Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
 Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
-Executing nuget actions took 1.49 sec
+Executing nuget actions took 1.36 sec
 -- Looking for include file endian.h
 -- Looking for include file endian.h - not found
 -- Looking for include file err.h
@@ -132,8 +120,8 @@ Executing nuget actions took 1.49 sec
 -- Looking for timingsafe_bcmp - not found
 -- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
 -- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
--- Configuring done (29.6s)
--- Generating done (2.6s)
+-- Configuring done (26.8s)
+-- Generating done (2.5s)
 -- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
 MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
 
@@ -160,63 +148,63 @@ MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
   crl_common_list.cpp
   crl_common_on_main.cpp
 === last 60 lines ===
-C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_base\base\flat_map.h(369,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/controls/silent_toggle.cpp')
+  window_filters_menu.cpp
+  window_history_hider.cpp
+  window_lock_widgets.cpp
+  window_logout_box.cpp
+  window_main_menu.cpp
+  window_main_menu_helpers.cpp
+  window_media_preview.cpp
+  window_no_paid_token.cpp
+  window_peer_menu.cpp
+  window_peer_menu_contact.cpp
+  window_restore_shell.cpp
+  window_saved_windows.cpp
+  window_separate_id.cpp
+  window_session_media.cpp
+  window_session_controller.cpp
+  window_session_controller_bot_forum.cpp
+  window_session_controller_contact.cpp
+  window_setup_email.cpp
+  window_text_drop.cpp
+  window_unlock_passcode_box.cpp
+  window_theme.cpp
+  window_theme_editor.cpp
+  window_theme_editor_block.cpp
+  window_theme_editor_box.cpp
+  window_theme_preview.cpp
+  window_theme_warning.cpp
+  window_themes_chat.cpp
+  window_themes_cloud_list.cpp
+  window_themes_embedded.cpp
+  window_themes_generate_name.cpp
+  apiwrap.cpp
+  logs.cpp
+  main.cpp
+  mainwidget.cpp
+  mainwindow.cpp
+  settings.cpp
+  tray.cpp
+  tray_accounts_menu_dummy.cpp
+  qrc_ayu_Release.cpp
+  qrc_emoji_1_Release.cpp
+  qrc_emoji_2_Release.cpp
+  qrc_emoji_3_Release.cpp
+  qrc_emoji_4_Release.cpp
+  qrc_emoji_5_Release.cpp
+  qrc_emoji_6_Release.cpp
+  qrc_emoji_7_Release.cpp
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1068083,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/S2QZPQTJF5/qrc_ayu_Release.cpp')
   
-C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\controls\location_picker.cpp(77,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/controls/location_picker.cpp')
-  
-  emoji_fly_animation.cpp
-  field_rewrite_animation.cpp
-C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\deque(1099,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/controls/userpic_button.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(465,2): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/effects/field_rewrite_animation.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(192,42): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/effects/credits_graphics.cpp')
-  
-  message_sending_animation_controller.cpp
-  message_sending_history.cpp
-  message_sending_text_flight.cpp
-  peer_qr_colors_panel.cpp
-C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(673,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/effects/message_sending_text_flight.cpp')
-  
-C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3372,70): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/effects/message_sending_animation_controller.cpp')
-  
-C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(860,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file '../../Telegram/SourceFiles/ui/effects/peer_qr_colors_panel.cpp')
-  
-  peer_qr_emoji_field.cpp
-  peer_qr_gift_field.cpp
-  peer_qr_gifts_panel.cpp
-  peer_qr_layer.cpp
-  peer_qr_panel.cpp
-  peer_qr_pill.cpp
-  peer_qr_surface.cpp
-  reaction_fly_animation.cpp
-  thanos_effect.cpp
-  thanos_effect_controller.cpp
-  thanos_effect_renderer.cpp
-  thanos_effect_session.cpp
-  send_action_animations.cpp
-  voice_once_particles.cpp
-  image.cpp
-  image_location.cpp
-  image_location_factory.cpp
-  image_opaque_bounds.cpp
-  format_song_document_name.cpp
-  expandable_peer_list.cpp
-  chat_filters_tabs_strip.cpp
-  peer_bubble.cpp
-  countryinput.cpp
-  dynamic_thumbnails.cpp
-  filter_icons.cpp
-C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\expandable_peer_list.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\expandable_peer_list.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  filter_icon_panel.cpp
-C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\dynamic_thumbnails.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\dynamic_thumbnails.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\widgets\chat_filters_tabs_strip.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\chat_filters_tabs_strip.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-cl : command line  error D8040: error creating or communicating with child process [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  qrc_emoji_8_Release.cpp
+  qrc_emoji_preview_Release.cpp
+  qrc_animations_Release.cpp
+  qrc_export_Release.cpp
+  qrc_export_rich_Release.cpp
+  qrc_picker_Release.cpp
+  qrc_telegram_Release.cpp
+  qrc_sounds_Release.cpp
+  qrc_tgw_Release.cpp
+  qrc_shaders_Release.cpp
+  qrc_models_Release.cpp
