@@ -25,6 +25,6 @@ constexpr auto AppFile = "KiloGram"_cs;
 constexpr auto AppVersion = 7005003;
 constexpr auto AppVersionStr = "7.5.3";
 // KiloGram's own release version (Telegram base version + -kgN patch number).
-constexpr auto AppForkVersionStr = "7.5.3-kg1";
+constexpr auto AppForkVersionStr = "7.5.3-kg2";
 constexpr auto AppBetaVersion = false;
 constexpr auto AppAlphaVersion = TDESKTOP_ALPHA_VERSION;
