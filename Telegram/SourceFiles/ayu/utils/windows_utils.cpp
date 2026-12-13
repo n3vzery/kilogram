@@ -141,7 +141,19 @@ void processNewPinned(const QString &iconPath) {
 		hr = shellLink->GetPath(dst, MAX_PATH, nullptr, 0);
 		if (!SUCCEEDED(hr)) continue;
 
-		if (Platform::AppUserModelId::GetUniqueFileId(dst) == srcid) {
+		// A target padded with trailing spaces or NBSP does not
+		// resolve to a file, so the id check below misses it.
+		const auto target = QString::fromWCharArray(dst);
+		auto trimmed = target;
+		while (!trimmed.isEmpty() && trimmed.back().isSpace()) {
+			trimmed.chop(1);
+		}
+		const auto exe = QDir::toNativeSeparators(
+			QCoreApplication::applicationFilePath());
+		const auto padded = (trimmed != target
+			&& !trimmed.compare(exe, Qt::CaseInsensitive));
+		if (padded
+			|| Platform::AppUserModelId::GetUniqueFileId(dst) == srcid) {
 			auto propertyStore = shellLink.try_as<IPropertyStore>();
 			if (!propertyStore) {
 				continue;
