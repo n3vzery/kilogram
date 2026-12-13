@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Telegram/Resources/art/ayu/default/app.png" alt="KiloGram kettlebell logo" width="128">
+  <img src="Telegram/Resources/art/ayu/blue/app.png" alt="KiloGram kettlebell logo" width="128">
 </p>
 
 # KiloGram
