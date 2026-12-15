@@ -143,10 +143,11 @@ void BuildDonations(SectionBuilder &builder) {
 			const auto container = wctx.container;
 
 			AddSubsectionTitle(container, tr::ayu_SupportHeader());
-			AddCryptoDonate("Solana", "solana", QString("CyAcEFouumgnAqm4Z24frQVgwuRDapLK3FnMtVPRLYKN"), container);
-			AddCryptoDonate("Ethereum", "ethereum", QString("0x064532f115223298bd34551cea3b5563c101a115"), container);
-			AddCryptoDonate("Bitcoin (SegWit)", "bitcoin", QString("bc1ql8k70eavvyllcxafxq6jvsgf47zepzl7d3qegu"), container);
-			AddCryptoDonate("Bitcoin (Taproot)", "bitcoin", QString("bc1pdqzfvxfwwrsn63c96dqzcxsekmufe52hrwgskwxmm64uep7mphuqmafdel"), container);
+			AddCryptoDonate("Solana", "solana", QString("E61oCnHN6LX6C8sperR9qwTnfV4LNVAikeUDgduo5fTz"), container);
+			AddCryptoDonate("Ethereum", "ethereum", QString("0xE842619E0AfF13F6440d6a2813a36273265fd7C8"), container);
+			AddCryptoDonate("Bitcoin", "bitcoin", QString("bc1qajqs67eut9zjm2s07rpxkp0xqynchmhuu4vprs"), container);
+			AddCryptoDonate("TON (GRAM)", "ton", QString("UQBj3WVzC-SpWNS1vVeEk8HTo9m_ZpgQ0aVdHB5CQLRtjYLr"), container);
+			AddCryptoDonate("USDT (TRC20)", "tron", QString("TBDtLigEyPxVyRsbPvbS3Wpq33ZQ3ErrcQ"), container);
 			AddSkip(container);
 
 			AddDividerText(container,
