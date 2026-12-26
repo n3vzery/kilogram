@@ -1,210 +1,118 @@
-workflow: Windows. ref: refs/heads/dev sha: bb559b75237a5881af7b35b94600df5118777b5e run: 49151231268
+workflow: Linux. ref: refs/pull/4/merge sha: 08a0cd1fe43ea444752c71725ea4302a96c9699b run: 52002673579
 === first errors ===
-24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
-3564:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1068083,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-=== log lines 1-144 ===
-The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
-The error=dev option is deprecated.  Use -Werror=author instead.
--- Building for: Visual Studio 18 2026
-Version: 7.5.3
--- The C compiler identification is MSVC 19.44.35230.0
--- The CXX compiler identification is MSVC 19.44.35230.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-CMake Warning (uninitialized) at cmake/variables.cmake:45 (cmake_dependent_option):
-  uninitialized variable 'LINUX'
-Call Stack (most recent call first):
-  CMakeLists.txt:46 (include)
-
-
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
--- Looking for pthread_create in pthreads
--- Looking for pthread_create in pthreads - not found
--- Looking for pthread_create in pthread
--- Looking for pthread_create in pthread - not found
--- Found Threads: TRUE
--- Found ZLIB: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Release/zlibstatic.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Debug/zlibstaticd.lib (found version "1.3.2.1")
--- Found WrapSystemZLIB: TRUE (found version "1.3.2.1")
--- Using system ZLIB.
--- Found WrapZLIB: TRUE (found version "1.3.2.1")
--- Performing Test HAVE_STDATOMIC
--- Performing Test HAVE_STDATOMIC - Success
--- Found WrapAtomic: TRUE
--- Using Qt bundled PCRE2.
--- Found WrapPCRE2: TRUE (found version "6.12.1")
--- Found lcms version 2.20, C:/Users/runneradmin/TBuild/Libraries/win64/liblcms2/out/Release/src/liblcms2.a
--- Using Qt bundled PNG.
--- Found WrapPNG: TRUE (found version "6.12.1")
--- Using Qt bundled Harfbuzz.
--- Found WrapHarfbuzz: TRUE (found version "6.12.1")
--- Using Qt bundled Freetype.
--- Found WrapFreetype: TRUE (found version "6.12.1")
--- Found WrapSystemJpeg: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Release/jpeg-static.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Debug/jpeg-static.lib (found version "80")
--- Using system Jpeg.
--- Found WrapJpeg: TRUE (found version "80")
--- Found WrapWebP: C:/Users/runneradmin/TBuild/Libraries/win64/libwebp/src
--- Found EGL: C:/Users/runneradmin/TBuild/Libraries/win64/tg_angle/include (found version "1.5")
--- Found Python3: C:/Users/runneradmin/TBuild/kilogram/../ThirdParty/python/Scripts/python (found version "3.12.10") found components: Interpreter
--- Found Git: C:/Program Files/Git/bin/git.exe (found version "2.56.1.windows.2")
-Resolved NuGet executable: C:/Users/runneradmin/TBuild/ThirdParty/NuGet/nuget.exe
-Feeds used:
-  https://api.nuget.org/v3/index.json
-  C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
-
-
-
-Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
-Gathering dependency information took 416 ms
-Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
-Resolving dependency information took 0 ms
-Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
-Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
-Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
-  GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
-  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 2ms
-Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
-Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
-Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
-Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
-Executing nuget actions took 1.36 sec
--- Looking for include file endian.h
--- Looking for include file endian.h - not found
--- Looking for include file err.h
--- Looking for include file err.h - not found
--- Looking for include file signal.h
--- Looking for include file signal.h - found
--- Looking for include file sys/random.h
--- Looking for include file sys/random.h - not found
--- Looking for include file unistd.h
--- Looking for include file unistd.h - not found
--- Looking for arc4random_buf
--- Looking for arc4random_buf - not found
--- Looking for asprintf
--- Looking for asprintf - not found
--- Looking for clock_gettime
--- Looking for clock_gettime - not found
--- Looking for explicit_bzero
--- Looking for explicit_bzero - not found
--- Looking for freezero
--- Looking for freezero - not found
--- Looking for getline
--- Looking for getline - not found
--- Looking for getpagesize
--- Looking for getpagesize - not found
--- Looking for getrandom
--- Looking for getrandom - not found
--- Looking for memset_s
--- Looking for memset_s - not found
--- Looking for recallocarray
--- Looking for recallocarray - not found
--- Looking for strlcat
--- Looking for strlcat - not found
--- Looking for strlcpy
--- Looking for strlcpy - not found
--- Looking for strsep
--- Looking for strsep - not found
--- Looking for sysconf
--- Looking for sysconf - not found
--- Looking for timespecsub
--- Looking for timespecsub - not found
--- Looking for timingsafe_bcmp
--- Looking for timingsafe_bcmp - not found
--- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
--- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
--- Configuring done (26.8s)
--- Generating done (2.5s)
--- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
-MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
-
-  Checking File Globs
-  1>Checking Build System
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/win_directx_helper/CMakeLists.txt
-  1>Generating scheme (td_scheme)
-  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1571: SyntaxWarning: invalid escape sequence '\g'
-    source = rrr1.sub('''bool MTPD\g<class>::is_noforwards() const {
-  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1577: SyntaxWarning: invalid escape sequence '\g'
-    source = rrr2.sub('''bool MTPD\g<class>::is_restricted() const {
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
-  win_directx_helper.cpp
-  win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
-  init.cpp
-  basic_tokenized_file.cpp
-  checked_utf8_string.cpp
-  clean_file.cpp
-  cpp_file.cpp
-  crl_common_fp_exceptions.cpp
-  crl_common_list.cpp
-  crl_common_on_main.cpp
+3186:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o 
+3189:/usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp:764:44: error: ‘struct HistoryView::Photo::Streamed’ has no member named ‘roundingCorners’
+=== log lines 3146-3306 ===
+[2336/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_bot_menu_hold.cpp.o
+[2337/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_top_controls.cpp.o
+[2338/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_forward_panel.cpp.o
+[2339/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_rich_draft_preview.cpp.o
+[2340/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_search.cpp.o
+[2341/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_ttl_button.cpp.o
+[2342/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_live_effects.cpp.o
+[2343/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_video_cover_uploader.cpp.o
+[2344/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_cut.cpp.o
+[2345/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_draft_options.cpp.o
+[2346/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_keys.cpp.o
+[2347/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_live_text.cpp.o
+[2348/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_suggest_options.cpp.o
+[2349/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_webpage_processor.cpp.o
+[2350/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_birthday_suggestion.cpp.o
+[2351/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_call.cpp.o
+[2352/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_community_added.cpp.o
+[2353/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_dice.cpp.o
+[2354/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_custom_emoji.cpp.o
+[2355/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_ephemeral_plate.cpp.o
+[2356/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_contact.cpp.o
+[2357/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_file.cpp.o
+[2358/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_game.cpp.o
+[2359/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_giveaway.cpp.o
+[2360/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_document.cpp.o
+[2361/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_html_widget.cpp.o
+[2362/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_bar.cpp.o
+[2363/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_controls.cpp.o
+[2364/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_invoice.cpp.o
+[2365/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_gif.cpp.o
+[2366/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_large_emoji.cpp.o
+[2367/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_location.cpp.o
+[2368/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media.cpp.o
+[2369/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_gram_transfer.cpp.o
+[2370/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_spoiler.cpp.o
+[2371/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_generic.cpp.o
+[2372/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_no_forwards_request.cpp.o
+[2373/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_unwrapped.cpp.o
+[2374/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_grouped.cpp.o
+[2375/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o
+FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o 
+/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/history/view/media/history_view_photo.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp
+/usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp: In member function ‘bool HistoryView::Photo::paintUserpicFrame(QPainter&, QPoint, bool) const’:
+/usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp:764:44: error: ‘struct HistoryView::Photo::Streamed’ has no member named ‘roundingCorners’
+  764 |                                 _streamed->roundingCorners,
+      |                                            ^~~~~~~~~~~~~~~
+[2376/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_common.cpp.o
+[2377/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_save_document_action.cpp.o
+[2378/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/menu/history_view_poll_menu.cpp.o
+[2379/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_premium_gift.cpp.o
+[2380/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_poll.cpp.o
+ninja: build stopped: subcommand failed.
 === last 60 lines ===
-  window_filters_menu.cpp
-  window_history_hider.cpp
-  window_lock_widgets.cpp
-  window_logout_box.cpp
-  window_main_menu.cpp
-  window_main_menu_helpers.cpp
-  window_media_preview.cpp
-  window_no_paid_token.cpp
-  window_peer_menu.cpp
-  window_peer_menu_contact.cpp
-  window_restore_shell.cpp
-  window_saved_windows.cpp
-  window_separate_id.cpp
-  window_session_media.cpp
-  window_session_controller.cpp
-  window_session_controller_bot_forum.cpp
-  window_session_controller_contact.cpp
-  window_setup_email.cpp
-  window_text_drop.cpp
-  window_unlock_passcode_box.cpp
-  window_theme.cpp
-  window_theme_editor.cpp
-  window_theme_editor_block.cpp
-  window_theme_editor_box.cpp
-  window_theme_preview.cpp
-  window_theme_warning.cpp
-  window_themes_chat.cpp
-  window_themes_cloud_list.cpp
-  window_themes_embedded.cpp
-  window_themes_generate_name.cpp
-  apiwrap.cpp
-  logs.cpp
-  main.cpp
-  mainwidget.cpp
-  mainwindow.cpp
-  settings.cpp
-  tray.cpp
-  tray_accounts_menu_dummy.cpp
-  qrc_ayu_Release.cpp
-  qrc_emoji_1_Release.cpp
-  qrc_emoji_2_Release.cpp
-  qrc_emoji_3_Release.cpp
-  qrc_emoji_4_Release.cpp
-  qrc_emoji_5_Release.cpp
-  qrc_emoji_6_Release.cpp
-  qrc_emoji_7_Release.cpp
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1068083,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/S2QZPQTJF5/qrc_ayu_Release.cpp')
-  
-  qrc_emoji_8_Release.cpp
-  qrc_emoji_preview_Release.cpp
-  qrc_animations_Release.cpp
-  qrc_export_Release.cpp
-  qrc_export_rich_Release.cpp
-  qrc_picker_Release.cpp
-  qrc_telegram_Release.cpp
-  qrc_sounds_Release.cpp
-  qrc_tgw_Release.cpp
-  qrc_shaders_Release.cpp
-  qrc_models_Release.cpp
+[2328/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_ai_tooltip.cpp.o
+[2329/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_ai_rewrite.cpp.o
+[2330/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_controls_ai_rewrite.cpp.o
+[2331/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_draft_writer.cpp.o
+[2332/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/admin_log/history_admin_log_inner.cpp.o
+[2333/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_media_edit_manager.cpp.o
+[2334/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_stash.cpp.o
+[2335/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_stash_hint.cpp.o
+[2336/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_bot_menu_hold.cpp.o
+[2337/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_top_controls.cpp.o
+[2338/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_forward_panel.cpp.o
+[2339/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_rich_draft_preview.cpp.o
+[2340/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_search.cpp.o
+[2341/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_ttl_button.cpp.o
+[2342/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_live_effects.cpp.o
+[2343/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_video_cover_uploader.cpp.o
+[2344/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_cut.cpp.o
+[2345/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_draft_options.cpp.o
+[2346/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_keys.cpp.o
+[2347/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_live_text.cpp.o
+[2348/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_suggest_options.cpp.o
+[2349/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_webpage_processor.cpp.o
+[2350/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_birthday_suggestion.cpp.o
+[2351/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_call.cpp.o
+[2352/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_community_added.cpp.o
+[2353/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_dice.cpp.o
+[2354/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_custom_emoji.cpp.o
+[2355/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_ephemeral_plate.cpp.o
+[2356/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_contact.cpp.o
+[2357/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_file.cpp.o
+[2358/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_game.cpp.o
+[2359/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_giveaway.cpp.o
+[2360/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_document.cpp.o
+[2361/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_html_widget.cpp.o
+[2362/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_voice_record_bar.cpp.o
+[2363/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/controls/history_view_compose_controls.cpp.o
+[2364/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_invoice.cpp.o
+[2365/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_gif.cpp.o
+[2366/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_large_emoji.cpp.o
+[2367/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_location.cpp.o
+[2368/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media.cpp.o
+[2369/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_gram_transfer.cpp.o
+[2370/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_spoiler.cpp.o
+[2371/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_generic.cpp.o
+[2372/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_no_forwards_request.cpp.o
+[2373/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_unwrapped.cpp.o
+[2374/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_grouped.cpp.o
+[2375/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o
+FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o 
+/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/history/view/media/history_view_photo.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_photo.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp
+/usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp: In member function ‘bool HistoryView::Photo::paintUserpicFrame(QPainter&, QPoint, bool) const’:
+/usr/src/tdesktop/Telegram/SourceFiles/history/view/media/history_view_photo.cpp:764:44: error: ‘struct HistoryView::Photo::Streamed’ has no member named ‘roundingCorners’
+  764 |                                 _streamed->roundingCorners,
+      |                                            ^~~~~~~~~~~~~~~
+[2376/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_media_common.cpp.o
+[2377/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_save_document_action.cpp.o
+[2378/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/menu/history_view_poll_menu.cpp.o
+[2379/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_premium_gift.cpp.o
+[2380/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/history/view/media/history_view_poll.cpp.o
+ninja: build stopped: subcommand failed.
