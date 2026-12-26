@@ -22,8 +22,8 @@ constexpr auto AppId = "{53F49750-6209-4FBF-9CA8-7A333C87D666}"_cs;
 constexpr auto AppNameOld = "Kilogram for Windows"_cs;
 constexpr auto AppName = "KiloGram"_cs;
 constexpr auto AppFile = "KiloGram"_cs;
-constexpr auto AppVersion = 7005003;
-constexpr auto AppVersionStr = "7.5.3";
+constexpr auto AppVersion = 7005004;
+constexpr auto AppVersionStr = "7.5.4";
 // KiloGram's own release version (Telegram base version + -kgN patch number).
 constexpr auto AppForkVersionStr = "7.5.3-kg3";
 constexpr auto AppBetaVersion = false;
