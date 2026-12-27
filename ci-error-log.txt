@@ -1,25 +1,25 @@
-workflow: Windows. ref: refs/heads/dev sha: b48554668242f1611cba0060edee0dd4235a8d24 run: 52062481342
+workflow: Windows. ref: refs/tags/v7.5.4-kg1 sha: b48554668242f1611cba0060edee0dd4235a8d24 run: 52062485165
 === first errors ===
 24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
-3587:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3596:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3599:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\mainwidget.cpp(3576,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3602:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3609:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3612:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3619:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3622:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3629:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3632:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3639:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3642:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3649:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3652:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3659:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3662:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_preview_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3669:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_preview_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3672:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_animations_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3679:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_animations_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3592:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3600:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3603:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3610:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3613:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3620:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3623:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3630:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(492892,30): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3633:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\predefined C++ types (compiler internal)(24,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3636:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3639:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(1098,119): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3642:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_5_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3649:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_5_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3652:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3659:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3662:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3669:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3672:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3679:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
 === log lines 1-144 ===
 The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
 The error=dev option is deprecated.  Use -Werror=author instead.
@@ -81,19 +81,19 @@ Feeds used:
 
 
 Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
-Gathering dependency information took 407 ms
+Gathering dependency information took 358 ms
 Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
 Resolving dependency information took 0 ms
 Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
   GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
-  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 4ms
+  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 6ms
 Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
 Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
-Executing nuget actions took 1.36 sec
+Executing nuget actions took 1.64 sec
 -- Looking for include file endian.h
 -- Looking for include file endian.h - not found
 -- Looking for include file err.h
@@ -138,34 +138,38 @@ Executing nuget actions took 1.36 sec
 -- Looking for timingsafe_bcmp - not found
 -- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
 -- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
--- Configuring done (30.1s)
--- Generating done (3.0s)
+-- Configuring done (30.9s)
+-- Generating done (2.7s)
 -- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
 MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   1>Checking Build System
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/win_directx_helper/CMakeLists.txt
+  win_directx_helper.cpp
   1>Generating scheme (td_scheme)
   C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1571: SyntaxWarning: invalid escape sequence '\g'
     source = rrr1.sub('''bool MTPD\g<class>::is_noforwards() const {
   C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1577: SyntaxWarning: invalid escape sequence '\g'
     source = rrr2.sub('''bool MTPD\g<class>::is_restricted() const {
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
-  win_directx_helper.cpp
   win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
+  init.cpp
   basic_tokenized_file.cpp
   checked_utf8_string.cpp
   clean_file.cpp
   cpp_file.cpp
-  init.cpp
+  logging.cpp
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
   crl_common_fp_exceptions.cpp
   crl_common_list.cpp
-  crl_common_on_main.cpp
 === last 60 lines ===
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_picker_Release.cpp')
+      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1):
+      PCH: Unable to commit memory across file map
       C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1):
       please visit https://aka.ms/pch-help for more details
   
@@ -182,7 +186,6 @@ C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qr
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_telegram_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_telegram_Release.cpp')
   
-  qrc_sounds_Release.cpp
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_sounds_Release.cpp')
       C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1):
@@ -193,7 +196,6 @@ C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qr
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_sounds_Release.cpp')
   
-  qrc_tgw_Release.cpp
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_tgw_Release.cpp')
       C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1):
@@ -204,7 +206,6 @@ C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qr
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_tgw_Release.cpp')
   
-  qrc_shaders_Release.cpp
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/J2CBEEI3P5/qrc_shaders_Release.cpp')
       C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1):
@@ -215,7 +216,6 @@ C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qr
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/J2CBEEI3P5/qrc_shaders_Release.cpp')
   
-  qrc_models_Release.cpp
 C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
   (compiling source file 'Telegram_autogen/DZDAKFTJRW/qrc_models_Release.cpp')
       C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1):
