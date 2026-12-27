@@ -1,118 +1,220 @@
-workflow: Linux. ref: refs/pull/4/merge sha: 3190d60f4d8c356f6fd2e0c404eed258ab6f1a8a run: 52022172134
+workflow: Windows. ref: refs/pull/4/merge sha: 3190d60f4d8c356f6fd2e0c404eed258ab6f1a8a run: 52022172213
 === first errors ===
-3871:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o 
-3874:/usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp:83:25: error: ‘_roundingCorners’ was not declared in this scope
-=== log lines 3831-3991 ===
-[3021/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/emoji_fly_animation.cpp.o
-[3022/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/field_rewrite_animation.cpp.o
-[3023/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_history.cpp.o
-[3024/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/table_rows.cpp.o
-[3025/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/credits_graphics.cpp.o
-[3026/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_emoji_field.cpp.o
-[3027/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_colors_panel.cpp.o
-[3028/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_animation_controller.cpp.o
-[3029/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_gift_field.cpp.o
-[3030/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/userpic_button.cpp.o
-[3031/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_text_flight.cpp.o
-[3032/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_layer.cpp.o
-[3033/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_panel.cpp.o
-[3034/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_gifts_panel.cpp.o
-[3035/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_pill.cpp.o
-[3036/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/reaction_fly_animation.cpp.o
-[3037/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect.cpp.o
-[3038/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/send_action_animations.cpp.o
-[3039/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_renderer.cpp.o
-[3040/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_controller.cpp.o
-[3041/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_session.cpp.o
-[3042/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/voice_once_particles.cpp.o
-[3043/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_surface.cpp.o
-[3044/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_opaque_bounds.cpp.o
-[3045/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image.cpp.o
-[3046/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_location_factory.cpp.o
-[3047/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_location.cpp.o
-[3048/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/text/format_song_document_name.cpp.o
-[3049/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/peer_bubble.cpp.o
-[3050/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/countryinput.cpp.o
-[3051/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_icons.cpp.o
-[3052/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/expandable_peer_list.cpp.o
-[3053/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/dynamic_thumbnails.cpp.o
-[3054/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_icon_panel.cpp.o
-[3055/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/item_text_options.cpp.o
-[3056/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/rows_scroll_cache.cpp.o
-[3057/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_title_icon.cpp.o
-[3058/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/top_background_gradient.cpp.o
-[3059/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_address.cpp.o
-[3060/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o
-FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o 
-/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/ui/peer/video_userpic_player.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp
-/usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp: In member function ‘QImage Ui::VideoUserpicPlayer::frame(QSize, gsl::not_null<PeerData*>, bool)’:
-/usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp:83:25: error: ‘_roundingCorners’ was not declared in this scope
-   83 |                         _roundingCorners,
-      |                         ^~~~~~~~~~~~~~~~
-[3061/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_address_label.cpp.o
-[3062/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_amount_painter.cpp.o
-[3063/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/unread_badge.cpp.o
-[3064/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/chat_filters_tabs_strip.cpp.o
-[3065/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_amount_field.cpp.o
-ninja: build stopped: subcommand failed.
+24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+3457:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ui\peer\video_userpic_player.cpp(83,4): error C2065: '_roundingCorners': undeclared identifier [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3575:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4911,13): error C2082: redefinition of formal parameter 'summary' [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3578:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,2): error C2665: 'applyGhostScheduling': no overloaded function could convert all the argument types [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3602:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_2_Release_CMAKE_.cpp(85897,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3606:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_4_Release_CMAKE_.cpp(32785,41): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3609:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(864,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3612:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_3_Release_CMAKE_.cpp(51360,61): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3629:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\PO3CNGJD5B\qrc_animations_Release_CMAKE_.cpp(93716,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3632:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\DZDAKFTJRW\qrc_models_Release_CMAKE_.cpp(19284,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3635:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\PO3CNGJD5B\qrc_telegram_Release_CMAKE_.cpp(81903,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3638:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1006132,65): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+=== log lines 1-144 ===
+The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
+The error=dev option is deprecated.  Use -Werror=author instead.
+-- Building for: Visual Studio 18 2026
+Version: 7.5.4
+-- The C compiler identification is MSVC 19.44.35230.0
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (uninitialized) at cmake/variables.cmake:45 (cmake_dependent_option):
+  uninitialized variable 'LINUX'
+Call Stack (most recent call first):
+  CMakeLists.txt:46 (include)
+
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Found ZLIB: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Release/zlibstatic.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Debug/zlibstaticd.lib (found version "1.3.2.1")
+-- Found WrapSystemZLIB: TRUE (found version "1.3.2.1")
+-- Using system ZLIB.
+-- Found WrapZLIB: TRUE (found version "1.3.2.1")
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Using Qt bundled PCRE2.
+-- Found WrapPCRE2: TRUE (found version "6.12.1")
+-- Found lcms version 2.20, C:/Users/runneradmin/TBuild/Libraries/win64/liblcms2/out/Release/src/liblcms2.a
+-- Using Qt bundled PNG.
+-- Found WrapPNG: TRUE (found version "6.12.1")
+-- Using Qt bundled Harfbuzz.
+-- Found WrapHarfbuzz: TRUE (found version "6.12.1")
+-- Using Qt bundled Freetype.
+-- Found WrapFreetype: TRUE (found version "6.12.1")
+-- Found WrapSystemJpeg: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Release/jpeg-static.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Debug/jpeg-static.lib (found version "80")
+-- Using system Jpeg.
+-- Found WrapJpeg: TRUE (found version "80")
+-- Found WrapWebP: C:/Users/runneradmin/TBuild/Libraries/win64/libwebp/src
+-- Found EGL: C:/Users/runneradmin/TBuild/Libraries/win64/tg_angle/include (found version "1.5")
+-- Found Python3: C:/Users/runneradmin/TBuild/kilogram/../ThirdParty/python/Scripts/python (found version "3.12.10") found components: Interpreter
+-- Found Git: C:/Program Files/Git/bin/git.exe (found version "2.56.1.windows.2")
+Resolved NuGet executable: C:/Users/runneradmin/TBuild/ThirdParty/NuGet/nuget.exe
+Feeds used:
+  https://api.nuget.org/v3/index.json
+  C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
+
+
+
+Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
+Gathering dependency information took 654 ms
+Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
+Resolving dependency information took 0 ms
+Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
+Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
+Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
+  GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
+  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 17ms
+Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
+Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
+Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
+Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
+Executing nuget actions took 3.81 sec
+-- Looking for include file endian.h
+-- Looking for include file endian.h - not found
+-- Looking for include file err.h
+-- Looking for include file err.h - not found
+-- Looking for include file signal.h
+-- Looking for include file signal.h - found
+-- Looking for include file sys/random.h
+-- Looking for include file sys/random.h - not found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - not found
+-- Looking for arc4random_buf
+-- Looking for arc4random_buf - not found
+-- Looking for asprintf
+-- Looking for asprintf - not found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - not found
+-- Looking for explicit_bzero
+-- Looking for explicit_bzero - not found
+-- Looking for freezero
+-- Looking for freezero - not found
+-- Looking for getline
+-- Looking for getline - not found
+-- Looking for getpagesize
+-- Looking for getpagesize - not found
+-- Looking for getrandom
+-- Looking for getrandom - not found
+-- Looking for memset_s
+-- Looking for memset_s - not found
+-- Looking for recallocarray
+-- Looking for recallocarray - not found
+-- Looking for strlcat
+-- Looking for strlcat - not found
+-- Looking for strlcpy
+-- Looking for strlcpy - not found
+-- Looking for strsep
+-- Looking for strsep - not found
+-- Looking for sysconf
+-- Looking for sysconf - not found
+-- Looking for timespecsub
+-- Looking for timespecsub - not found
+-- Looking for timingsafe_bcmp
+-- Looking for timingsafe_bcmp - not found
+-- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
+-- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
+-- Configuring done (52.5s)
+-- Generating done (3.3s)
+-- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/win_directx_helper/CMakeLists.txt
+  win_directx_helper.cpp
+  1>Generating scheme (td_scheme)
+  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1571: SyntaxWarning: invalid escape sequence '\g'
+    source = rrr1.sub('''bool MTPD\g<class>::is_noforwards() const {
+  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1577: SyntaxWarning: invalid escape sequence '\g'
+    source = rrr2.sub('''bool MTPD\g<class>::is_restricted() const {
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
+  win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
+  crl_common_fp_exceptions.cpp
+  crl_common_list.cpp
+  crl_common_on_main.cpp
+  crl_common_queue.cpp
+  crl_dispatch_async.cpp
+  crl_dispatch_queue.cpp
+  crl_dispatch_semaphore.cpp
+  crl_winapi_async.cpp
+  crl_winapi_fp_exceptions.cpp
 === last 60 lines ===
-[3013/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/boxes/peer_qr_box.cpp.o
-[3014/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/chat/choose_theme_controller.cpp.o
-[3015/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/keys_legend.cpp.o
-[3016/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/declarative_view.cpp.o
-[3017/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/emoji_button_factory.cpp.o
-[3018/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/silent_toggle.cpp.o
-[3019/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/animated_string.cpp.o
-[3020/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/location_picker.cpp.o
-[3021/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/emoji_fly_animation.cpp.o
-[3022/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/field_rewrite_animation.cpp.o
-[3023/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_history.cpp.o
-[3024/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/table_rows.cpp.o
-[3025/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/credits_graphics.cpp.o
-[3026/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_emoji_field.cpp.o
-[3027/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_colors_panel.cpp.o
-[3028/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_animation_controller.cpp.o
-[3029/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_gift_field.cpp.o
-[3030/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/controls/userpic_button.cpp.o
-[3031/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/message_sending_text_flight.cpp.o
-[3032/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_layer.cpp.o
-[3033/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_panel.cpp.o
-[3034/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_gifts_panel.cpp.o
-[3035/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_pill.cpp.o
-[3036/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/reaction_fly_animation.cpp.o
-[3037/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect.cpp.o
-[3038/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/send_action_animations.cpp.o
-[3039/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_renderer.cpp.o
-[3040/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_controller.cpp.o
-[3041/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/thanos_effect_session.cpp.o
-[3042/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/voice_once_particles.cpp.o
-[3043/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/effects/peer_qr_surface.cpp.o
-[3044/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_opaque_bounds.cpp.o
-[3045/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image.cpp.o
-[3046/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_location_factory.cpp.o
-[3047/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/image/image_location.cpp.o
-[3048/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/text/format_song_document_name.cpp.o
-[3049/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/peer_bubble.cpp.o
-[3050/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/countryinput.cpp.o
-[3051/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_icons.cpp.o
-[3052/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/expandable_peer_list.cpp.o
-[3053/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/dynamic_thumbnails.cpp.o
-[3054/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_icon_panel.cpp.o
-[3055/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/item_text_options.cpp.o
-[3056/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/rows_scroll_cache.cpp.o
-[3057/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/filter_title_icon.cpp.o
-[3058/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/top_background_gradient.cpp.o
-[3059/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_address.cpp.o
-[3060/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o
-FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o 
-/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/ui/peer/video_userpic_player.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/peer/video_userpic_player.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp
-/usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp: In member function ‘QImage Ui::VideoUserpicPlayer::frame(QSize, gsl::not_null<PeerData*>, bool)’:
-/usr/src/tdesktop/Telegram/SourceFiles/ui/peer/video_userpic_player.cpp:83:25: error: ‘_roundingCorners’ was not declared in this scope
-   83 |                         _roundingCorners,
-      |                         ^~~~~~~~~~~~~~~~
-[3061/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_address_label.cpp.o
-[3062/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_amount_painter.cpp.o
-[3063/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/unread_badge.cpp.o
-[3064/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ui/widgets/chat_filters_tabs_strip.cpp.o
-[3065/3203] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/wallet/wallet_amount_field.cpp.o
-ninja: build stopped: subcommand failed.
+      could be 'void applyGhostScheduling(Api::SendAction &,const QString &,int)'
+          C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,2):
+          'void applyGhostScheduling(Api::SendAction &,const QString &,int)': cannot convert argument 2 from 'const TextWithEntities' to 'const QString &'
+              C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,31):
+              Reason: cannot convert from 'const TextWithEntities' to 'const QString'
+              C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\ayu\utils\telegram_helpers.h(126,6):
+      or       'void applyGhostScheduling(gsl::not_null<Main::Session *>,Api::SendOptions &,int)'
+          C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,2):
+          'void applyGhostScheduling(gsl::not_null<Main::Session *>,Api::SendOptions &,int)': cannot convert argument 1 from 'ApiWrap::SendAction' to 'gsl::not_null<Main::Session *>'
+              C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,23):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\apiwrap.cpp(4912,2):
+      while trying to match the argument list '(ApiWrap::SendAction, const TextWithEntities)'
+  
+  tray_accounts_menu_dummy.cpp
+  qrc_ayu_Release.cpp
+  qrc_emoji_1_Release.cpp
+  qrc_emoji_2_Release.cpp
+  qrc_emoji_3_Release.cpp
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_2_Release_CMAKE_.cpp(85897,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/U2UXUZ4CID/qrc_emoji_2_Release.cpp')
+  
+  qrc_emoji_4_Release.cpp
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_4_Release_CMAKE_.cpp(32785,41): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/U2UXUZ4CID/qrc_emoji_4_Release.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\functional(864,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/mainwidget.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\U2UXUZ4CID\qrc_emoji_3_Release_CMAKE_.cpp(51360,61): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/U2UXUZ4CID/qrc_emoji_3_Release.cpp')
+  
+  qrc_emoji_5_Release.cpp
+  qrc_emoji_6_Release.cpp
+  qrc_emoji_7_Release.cpp
+  qrc_emoji_8_Release.cpp
+  qrc_emoji_preview_Release.cpp
+  qrc_animations_Release.cpp
+  qrc_export_Release.cpp
+  qrc_export_rich_Release.cpp
+  qrc_picker_Release.cpp
+  qrc_telegram_Release.cpp
+  qrc_sounds_Release.cpp
+  qrc_tgw_Release.cpp
+  qrc_shaders_Release.cpp
+  qrc_models_Release.cpp
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\PO3CNGJD5B\qrc_animations_Release_CMAKE_.cpp(93716,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_animations_Release.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\DZDAKFTJRW\qrc_models_Release_CMAKE_.cpp(19284,11): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/DZDAKFTJRW/qrc_models_Release.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\PO3CNGJD5B\qrc_telegram_Release_CMAKE_.cpp(81903,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_telegram_Release.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(1006132,65): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file 'Telegram_autogen/S2QZPQTJF5/qrc_ayu_Release.cpp')
+  
