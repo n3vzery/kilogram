@@ -6,13 +6,13 @@
 
 [![License](https://img.shields.io/github/license/n3vzery/kilogram?style=flat)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/n3vzery/kilogram/win.yml?style=flat&label=CI)](https://github.com/n3vzery/kilogram/actions/workflows/win.yml)
 
-KiloGram is a Telegram Desktop fork built on [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop). The current base is Telegram Desktop 7.5.3, with call controls, local chat tools, and a built-in WebSocket proxy added on top.
+KiloGram is a Telegram Desktop fork built on [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop). The current base is Telegram Desktop 7.5.4, with call controls, local chat tools, and a built-in WebSocket proxy added on top.
 
 <!-- screenshot:hero | type=desktop | description=KiloGram main window with the chat list and an open conversation | priority=MUST | format=png -->
 
 ## Download
 
-Release builds are published for Windows x64 and Linux x64. Versions use the Telegram base version plus a `-kg<n>` suffix, for example `7.5.3-kg2`. Tags add a leading `v`: `v7.5.3-kg2`.
+Release builds are published for Windows x64 and Linux x64. Versions use the Telegram base version plus a `-kg<n>` suffix, for example `7.5.4-kg1`. Tags add a leading `v`: `v7.5.4-kg1`.
 
 | Platform | File | Download |
 |----------|------|----------|
