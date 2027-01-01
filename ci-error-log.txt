@@ -1,228 +1,127 @@
-workflow: Windows. ref: refs/tags/v7.5.4-kg1 sha: b48554668242f1611cba0060edee0dd4235a8d24 run: 52062485165
+workflow: Linux. ref: refs/pull/5/merge sha: c94fecb114e22c01c9821327b958cd5e3e8df256 run: 53208990664
 === first errors ===
-24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
-3592:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3600:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_1_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3603:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3610:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_2_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3613:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3620:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_3_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3623:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3630:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\include_Release\S2QZPQTJF5\qrc_ayu_Release_CMAKE_.cpp(492892,30): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3633:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\predefined C++ types (compiler internal)(24,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3636:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_4_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3639:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(1098,119): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3642:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_5_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3649:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_5_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3652:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3659:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_6_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3662:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3669:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_7_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3672:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-3679:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\U2UXUZ4CID\qrc_emoji_8_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-=== log lines 1-144 ===
-The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
-The error=dev option is deprecated.  Use -Werror=author instead.
--- Building for: Visual Studio 18 2026
-Version: 7.5.4
--- The C compiler identification is MSVC 19.44.35230.0
--- The CXX compiler identification is MSVC 19.44.35230.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-CMake Warning (uninitialized) at cmake/variables.cmake:45 (cmake_dependent_option):
-  uninitialized variable 'LINUX'
-Call Stack (most recent call first):
-  CMakeLists.txt:46 (include)
-
-
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
--- Looking for pthread_create in pthreads
--- Looking for pthread_create in pthreads - not found
--- Looking for pthread_create in pthread
--- Looking for pthread_create in pthread - not found
--- Found Threads: TRUE
--- Found ZLIB: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Release/zlibstatic.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/zlib/Debug/zlibstaticd.lib (found version "1.3.2.1")
--- Found WrapSystemZLIB: TRUE (found version "1.3.2.1")
--- Using system ZLIB.
--- Found WrapZLIB: TRUE (found version "1.3.2.1")
--- Performing Test HAVE_STDATOMIC
--- Performing Test HAVE_STDATOMIC - Success
--- Found WrapAtomic: TRUE
--- Using Qt bundled PCRE2.
--- Found WrapPCRE2: TRUE (found version "6.12.1")
--- Found lcms version 2.20, C:/Users/runneradmin/TBuild/Libraries/win64/liblcms2/out/Release/src/liblcms2.a
--- Using Qt bundled PNG.
--- Found WrapPNG: TRUE (found version "6.12.1")
--- Using Qt bundled Harfbuzz.
--- Found WrapHarfbuzz: TRUE (found version "6.12.1")
--- Using Qt bundled Freetype.
--- Found WrapFreetype: TRUE (found version "6.12.1")
--- Found WrapSystemJpeg: optimized;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Release/jpeg-static.lib;debug;C:/Users/runneradmin/TBuild/Libraries/win64/mozjpeg/Debug/jpeg-static.lib (found version "80")
--- Using system Jpeg.
--- Found WrapJpeg: TRUE (found version "80")
--- Found WrapWebP: C:/Users/runneradmin/TBuild/Libraries/win64/libwebp/src
--- Found EGL: C:/Users/runneradmin/TBuild/Libraries/win64/tg_angle/include (found version "1.5")
--- Found Python3: C:/Users/runneradmin/TBuild/kilogram/../ThirdParty/python/Scripts/python (found version "3.12.10") found components: Interpreter
--- Found Git: C:/Program Files/Git/bin/git.exe (found version "2.56.1.windows.2")
-Resolved NuGet executable: C:/Users/runneradmin/TBuild/ThirdParty/NuGet/nuget.exe
-Feeds used:
-  https://api.nuget.org/v3/index.json
-  C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
-
-
-
-Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
-Gathering dependency information took 358 ms
-Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
-Resolving dependency information took 0 ms
-Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
-Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
-Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
-  GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
-  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 6ms
-Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
-Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
-Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
-Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
-Executing nuget actions took 1.64 sec
--- Looking for include file endian.h
--- Looking for include file endian.h - not found
--- Looking for include file err.h
--- Looking for include file err.h - not found
--- Looking for include file signal.h
--- Looking for include file signal.h - found
--- Looking for include file sys/random.h
--- Looking for include file sys/random.h - not found
--- Looking for include file unistd.h
--- Looking for include file unistd.h - not found
--- Looking for arc4random_buf
--- Looking for arc4random_buf - not found
--- Looking for asprintf
--- Looking for asprintf - not found
--- Looking for clock_gettime
--- Looking for clock_gettime - not found
--- Looking for explicit_bzero
--- Looking for explicit_bzero - not found
--- Looking for freezero
--- Looking for freezero - not found
--- Looking for getline
--- Looking for getline - not found
--- Looking for getpagesize
--- Looking for getpagesize - not found
--- Looking for getrandom
--- Looking for getrandom - not found
--- Looking for memset_s
--- Looking for memset_s - not found
--- Looking for recallocarray
--- Looking for recallocarray - not found
--- Looking for strlcat
--- Looking for strlcat - not found
--- Looking for strlcpy
--- Looking for strlcpy - not found
--- Looking for strsep
--- Looking for strsep - not found
--- Looking for sysconf
--- Looking for sysconf - not found
--- Looking for timespecsub
--- Looking for timespecsub - not found
--- Looking for timingsafe_bcmp
--- Looking for timingsafe_bcmp - not found
--- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
--- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
--- Configuring done (30.9s)
--- Generating done (2.7s)
--- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
-MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
-
-  Checking File Globs
-  1>Checking Build System
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/win_directx_helper/CMakeLists.txt
-  win_directx_helper.cpp
-  1>Generating scheme (td_scheme)
-  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1571: SyntaxWarning: invalid escape sequence '\g'
-    source = rrr1.sub('''bool MTPD\g<class>::is_noforwards() const {
-  C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\codegen\scheme/../../../lib_tl/tl\generate_tl.py:1577: SyntaxWarning: invalid escape sequence '\g'
-    source = rrr2.sub('''bool MTPD\g<class>::is_restricted() const {
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
-  win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
-  init.cpp
-  basic_tokenized_file.cpp
-  checked_utf8_string.cpp
-  clean_file.cpp
-  cpp_file.cpp
-  logging.cpp
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
-  crl_common_fp_exceptions.cpp
-  crl_common_list.cpp
+2573:FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o 
+2576:/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:597:17: error: ‘FileLoadTask::VoiceArgs’ has no non-static data member named ‘caption’
+2580:/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:859:37: error: invalid initialization of reference of type ‘Api::SendAction&’ from expression of type ‘const gsl::not_null<Main::Session*>’
+=== log lines 2533-2693 ===
+[1798/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/font_selector.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/font_selector.cpp: In constructor ‘AyuUi::Rows::Rows(QWidget*, const std::vector<Font>&, const QString&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/font_selector.cpp:226:20: warning: variable ‘descriptionOptions’ set but not used [-Wunused-but-set-variable]
+  226 |         const auto descriptionOptions = TextParseOptions{
+      |                    ^~~~~~~~~~~~~~~~~~
+[1799/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/donate_qr_box.cpp.o
+[1800/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/donate_info_box.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp: In function ‘object_ptr<Ui::RpWidget> Ui::{anonymous}::InfoRow(gsl::not_null<Ui::RpWidget*>, gsl::not_null<Main::Session*>, const QString&, const TextWithEntities&, gsl::not_null<const style::internal::Icon*>, const Ui::Text::MarkedContext&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp:117:26: warning: redundant move in initialization [-Wredundant-move]
+  117 |                 std::move(context)
+      |                 ~~~~~~~~~^~~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp:117:26: note: remove ‘std::move’ call
+[1801/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/theme_selector_box.cpp.o
+[1802/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/image_view.cpp.o
+[1803/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/mascot_widget.cpp.o
+[1804/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/icon_picker.cpp.o
+[1805/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/streamer_mode/platform/linux/streamer_mode_linux.cpp.o
+[1806/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/plugin_info_box.cpp.o
+[1807/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/message_shot_box.cpp.o
+[1808/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/avatar_corners_preview.cpp.o
+[1809/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/streamer_mode/streamer_mode.cpp.o
+[1810/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/updater/fork_updater.cpp.o
+[1811/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/ws_proxy/ws_proxy.cpp.o
+[1812/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/message_preview.cpp.o
+[1813/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/call_hotkey/call_hotkey.cpp.o
+[1814/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/reminders/reminders.cpp.o
+[1815/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/auto_reply/auto_reply.cpp.o
+[1816/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_forward.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp: In function ‘void AyuForward::forwardMessages(gsl::not_null<Main::Session*>, const Api::SendAction&, bool, const Data::ResolvedForwardDraft&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp:351:25: warning: loop variable ‘item’ creates a copy from type ‘const gsl::not_null<HistoryItem*>’ [-Wrange-loop-construct]
+  351 |         for (const auto item : items) {
+      |                         ^~~~
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp:351:25: note: use reference type to prevent copying
+  351 |         for (const auto item : items) {
+      |                         ^~~~
+      |                         &
+[1817/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/message_shot/message_shot.cpp.o
+[1818/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/message_shot/message_shot_theme_state.cpp.o
+[1819/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_forward_rich.cpp.o
+[1820/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o
+FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o 
+/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_BUILD_CONFIG=\"Release\" -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/ayu/features/forward/ayu_sync.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp: In lambda function:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:597:17: error: ‘FileLoadTask::VoiceArgs’ has no non-static data member named ‘caption’
+  597 |                 }));
+      |                 ^
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp: In lambda function:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:859:37: error: invalid initialization of reference of type ‘Api::SendAction&’ from expression of type ‘const gsl::not_null<Main::Session*>’
+  859 |                 StripEphemeralReply(session, sending.replyTo);
+      |                                     ^~~~~~~
+In file included from /usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:26:
+/usr/src/tdesktop/Telegram/SourceFiles/history/history_item_helpers.h:169:43: note: in passing argument 1 of ‘void StripEphemeralReply(Api::SendAction&)’
+  169 | void StripEphemeralReply(Api::SendAction &action);
+      |                          ~~~~~~~~~~~~~~~~~^~~~~~
+[1821/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/html_parser.cpp.o
+[1822/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/implementations/google.cpp.o
+[1823/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/implementations/yandex.cpp.o
+[1824/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/ayu_translator.cpp.o
+[1825/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/ayu_translate_provider.cpp.o
+ninja: build stopped: subcommand failed.
 === last 60 lines ===
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_picker_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_picker_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_picker_Release.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_telegram_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_telegram_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_telegram_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_telegram_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_telegram_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_telegram_Release.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_sounds_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_sounds_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_sounds_Release.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_tgw_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\PO3CNGJD5B\qrc_tgw_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/PO3CNGJD5B/qrc_tgw_Release.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/J2CBEEI3P5/qrc_shaders_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\J2CBEEI3P5\qrc_shaders_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/J2CBEEI3P5/qrc_shaders_Release.cpp')
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1): error C3859: Failed to create virtual memory for PCH [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/DZDAKFTJRW/qrc_models_Release.cpp')
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1):
-      PCH: Unable to commit memory across file map
-      C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1):
-      please visit https://aka.ms/pch-help for more details
-  
-C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram_autogen\DZDAKFTJRW\qrc_models_Release.cpp(1,1): error C1076: compiler limit: internal heap limit reached [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
-  (compiling source file 'Telegram_autogen/DZDAKFTJRW/qrc_models_Release.cpp')
-  
+[1798/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/font_selector.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/font_selector.cpp: In constructor ‘AyuUi::Rows::Rows(QWidget*, const std::vector<Font>&, const QString&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/font_selector.cpp:226:20: warning: variable ‘descriptionOptions’ set but not used [-Wunused-but-set-variable]
+  226 |         const auto descriptionOptions = TextParseOptions{
+      |                    ^~~~~~~~~~~~~~~~~~
+[1799/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/donate_qr_box.cpp.o
+[1800/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/donate_info_box.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp: In function ‘object_ptr<Ui::RpWidget> Ui::{anonymous}::InfoRow(gsl::not_null<Ui::RpWidget*>, gsl::not_null<Main::Session*>, const QString&, const TextWithEntities&, gsl::not_null<const style::internal::Icon*>, const Ui::Text::MarkedContext&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp:117:26: warning: redundant move in initialization [-Wredundant-move]
+  117 |                 std::move(context)
+      |                 ~~~~~~~~~^~~~~~~~~
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/ui/boxes/donate_info_box.cpp:117:26: note: remove ‘std::move’ call
+[1801/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/theme_selector_box.cpp.o
+[1802/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/image_view.cpp.o
+[1803/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/mascot_widget.cpp.o
+[1804/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/icon_picker.cpp.o
+[1805/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/streamer_mode/platform/linux/streamer_mode_linux.cpp.o
+[1806/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/plugin_info_box.cpp.o
+[1807/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/boxes/message_shot_box.cpp.o
+[1808/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/avatar_corners_preview.cpp.o
+[1809/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/streamer_mode/streamer_mode.cpp.o
+[1810/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/updater/fork_updater.cpp.o
+[1811/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/ws_proxy/ws_proxy.cpp.o
+[1812/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/ui/components/message_preview.cpp.o
+[1813/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/call_hotkey/call_hotkey.cpp.o
+[1814/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/reminders/reminders.cpp.o
+[1815/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/auto_reply/auto_reply.cpp.o
+[1816/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_forward.cpp.o
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp: In function ‘void AyuForward::forwardMessages(gsl::not_null<Main::Session*>, const Api::SendAction&, bool, const Data::ResolvedForwardDraft&)’:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp:351:25: warning: loop variable ‘item’ creates a copy from type ‘const gsl::not_null<HistoryItem*>’ [-Wrange-loop-construct]
+  351 |         for (const auto item : items) {
+      |                         ^~~~
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_forward.cpp:351:25: note: use reference type to prevent copying
+  351 |         for (const auto item : items) {
+      |                         ^~~~
+      |                         &
+[1817/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/message_shot/message_shot.cpp.o
+[1818/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/message_shot/message_shot_theme_state.cpp.o
+[1819/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_forward_rich.cpp.o
+[1820/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o
+FAILED: [code=1] Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o 
+/usr/bin/ccache  g++ -DAL_LIBTYPE_STATIC -DBWE_TEST_LOGGING_COMPILE_TIME_ENABLE=0 -DCRL_USE_TMC -DGI_INLINE -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_56 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_56 -DG_LOG_DOMAIN=\"Telegram\" -DHAVE_WEBRTC_VIDEO -DKCOREADDONS_EXPORT="" -DNDEBUG -DNO_MAIN_THREAD_WRAPPING -DOPENSSL_SUPPRESS_DEPRECATED -DQT_CORE_LIB -DQT_DBUS_LIB -DQT_DEPRECATED_WARNINGS_SINCE=0x051500 -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKWIDGETS_LIB -DQT_QUICK_LIB -DQT_SVG_LIB -DQT_WAYLANDCOMPOSITOR_LIB -DQT_WIDGETS_LIB -DRTC_DISABLE_TRACE_EVENTS -DRTC_ENABLE_H265 -DRTC_ENABLE_VP9 -DTDESKTOP_API_HASH=f3470487a29e5114ec45fcd617efce2d -DTDESKTOP_API_ID=30531516 -DTDESKTOP_BUILD_CONFIG=\"Release\" -DTDESKTOP_CANARY_COUNTER=0 -DTDESKTOP_CANARY_METADATA_MSG_ID=0 -DTDESKTOP_CANARY_PRIVATE_CHANNEL_ID=0 -DTDESKTOP_DISABLE_AUTOUPDATE -DTDESKTOP_DISABLE_CRASH_REPORTS -DTDESKTOP_UPDATE_CHANNEL=0 -DTDESKTOP_USE_PACKAGED -DTGCALLS_USE_STD_OPTIONAL -DTMC_WORK_ITEM=FUNCORO -DUSE_FILE32API=1 -DU_STATIC_IMPLEMENTATION=1 -DWEBRTC_APM_DEBUG_DUMP=0 -DWEBRTC_DUMMY_AUDIO_BUILD -DWEBRTC_ENABLE_PROTOBUF=0 -DWEBRTC_EXCLUDE_BUILT_IN_SSL_ROOT_CERTS -DWEBRTC_HAVE_DCSCTP -DWEBRTC_HAVE_SCTP -DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE -DWEBRTC_LIBRARY_IMPL -DWEBRTC_LINUX -DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=1 -DWEBRTC_OPUS_SUPPORT_120MS_PTIME=1 -DWEBRTC_OPUS_VARIABLE_COMPLEXITY=0 -DWEBRTC_POSIX -DWEBRTC_USE_BUILTIN_ISAC_FLOAT -DWEBRTC_USE_H264 -DWEBRTC_USE_PIPEWIRE -DWEBRTC_USE_X11 -DXXH_INLINE_ALL -D_LARGEFILE64_SOURCE=1 -D_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING -DCMAKE_INTDIR=\"Release\" -DLANG_KEYS_SUBSET=\"lang_subsets/ayu/features/forward/ayu_sync.cpp.h\" -I/usr/src/tdesktop/out/Telegram/Telegram_autogen/include_Release -I/usr/src/tdesktop/out/Telegram/gen -I/usr/src/tdesktop/Telegram/SourceFiles -I/usr/src/tdesktop/Telegram/ThirdParty/libcbor/src -I/usr/src/tdesktop/out/Telegram/fido2_gen -I/usr/src/tdesktop/Telegram/ThirdParty/twidget -I/usr/src/tdesktop/Telegram/ThirdParty/widget-sandbox/packages/desktop/sandbox/include -I/usr/src/tdesktop/Telegram/ThirdParty/tgcalls -I/usr/src/tdesktop/Telegram/lib_base -I/usr/src/tdesktop/Telegram/lib_rpl -I/usr/src/tdesktop/Telegram/lib_crl -I/usr/src/tdesktop/out/Telegram/lib_base/gen -I/usr/src/tdesktop/cmake/external/glib/cppgir -I/usr/src/tdesktop/cmake/external/glib/cppgir/override -I/usr/src/tdesktop/cmake/external/glib/cppgir/expected-lite/include -I/usr/src/tdesktop/Telegram/lib_tl -I/usr/src/tdesktop/out/Telegram/lib_ui/gen -I/usr/src/tdesktop/Telegram/lib_ui -I/usr/src/tdesktop/Telegram/lib_ui/emoji_suggestions -I/usr/src/tdesktop/Telegram/lib_lottie -I/usr/src/tdesktop/Telegram/lib_webrtc -I/usr/src/tdesktop/Telegram/lib_spellcheck -I/usr/src/tdesktop/Telegram/lib_storage -I/usr/src/tdesktop/Telegram/lib_qr -I/usr/src/tdesktop/Telegram/ThirdParty/QR/cpp -I/usr/src/tdesktop/Telegram/lib_translate -I/usr/src/tdesktop/Telegram/lib_webview -I/usr/src/tdesktop/out/Telegram/lib_webview/gen -I/usr/src/tdesktop/Telegram/SourceFiles/payments -I/usr/local/include/wallet_engine -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/common -I/usr/src/tdesktop/Telegram/lib_icu/icu_source/i18n -isystem /usr/src/tdesktop/Telegram/ThirdParty/GSL/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/TooManyCooks/include -isystem /usr/local/include/QtCore -isystem /usr/local/mkspecs/linux-g++ -isystem /usr/local/include/QtGui -isystem /usr/local/include/QtOpenGL -isystem /usr/local/include/QtWidgets -isystem /usr/local/include/QtOpenGLWidgets -isystem /usr/local/include/QtNetwork -isystem /usr/local/include/QtSvg -isystem /usr/local/include/QtCore/6.12.1 -isystem /usr/local/include/QtCore/6.12.1/QtCore -isystem /usr/local/include/QtGui/6.12.1 -isystem /usr/local/include/QtGui/6.12.1/QtGui -isystem /usr/local/include/QtDBus -isystem /usr/local/include/QtQuick -isystem /usr/local/include/QtQml -isystem /usr/local/include/QtQmlIntegration -isystem /usr/local/include/QtQuickWidgets -isystem /usr/local/include/QtWaylandCompositor -isystem /usr/src/tdesktop/Telegram/ThirdParty/range-v3/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/expected/include -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/io -isystem /usr/src/tdesktop/Telegram/ThirdParty/kcoreaddons/src/lib/util -isystem /usr/src/tdesktop/cmake/external/kcoreaddons/headers/public -isystem /usr/src/tdesktop/out/gen -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/gio-unix-2.0 -isystem /usr/local/include/AL -isystem /usr/local/include/tg_owt -isystem /usr/local/include/tg_owt/third_party/sframe/src/include -isystem /usr/local/include/tg_owt/third_party/sframe -isystem /usr/local/include/tg_owt/third_party/libyuv/include -isystem /usr/local/include/tg_owt/third_party/abseil-cpp -isystem /usr/local/include/opus -isystem /usr/local/include/tinyasr -isystem /usr/local/include/tinylid -isystem /usr/src/tdesktop/Telegram/ThirdParty/xxHash -O3  -pipe -fPIC -fno-strict-aliasing -fexceptions -fasynchronous-unwind-tables -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fhardened -Wno-hardened -O3 -DNDEBUG -std=gnu++20 -fPIC -fno-strict-aliasing -pipe -Wall -Wextra -Wno-unused-parameter -Wno-switch -Wno-maybe-uninitialized -Wno-missing-field-initializers -Wno-sign-compare -Wno-deprecated -Wno-array-bounds -Wno-free-nonheap-object -Wno-stringop-overflow -ffunction-sections -fdata-sections -pthread -Winvalid-pch -include /usr/src/tdesktop/out/Telegram/CMakeFiles/Telegram.dir/Release/cmake_pch.hxx -MD -MT Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o -MF Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o.d -o Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/forward/ayu_sync.cpp.o -c /usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp: In lambda function:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:597:17: error: ‘FileLoadTask::VoiceArgs’ has no non-static data member named ‘caption’
+  597 |                 }));
+      |                 ^
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp: In lambda function:
+/usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:859:37: error: invalid initialization of reference of type ‘Api::SendAction&’ from expression of type ‘const gsl::not_null<Main::Session*>’
+  859 |                 StripEphemeralReply(session, sending.replyTo);
+      |                                     ^~~~~~~
+In file included from /usr/src/tdesktop/Telegram/SourceFiles/ayu/features/forward/ayu_sync.cpp:26:
+/usr/src/tdesktop/Telegram/SourceFiles/history/history_item_helpers.h:169:43: note: in passing argument 1 of ‘void StripEphemeralReply(Api::SendAction&)’
+  169 | void StripEphemeralReply(Api::SendAction &action);
+      |                          ~~~~~~~~~~~~~~~~~^~~~~~
+[1821/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/html_parser.cpp.o
+[1822/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/implementations/google.cpp.o
+[1823/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/implementations/yandex.cpp.o
+[1824/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/ayu_translator.cpp.o
+[1825/3276] Building CXX object Telegram/CMakeFiles/Telegram.dir/Release/SourceFiles/ayu/features/translator/ayu_translate_provider.cpp.o
+ninja: build stopped: subcommand failed.
