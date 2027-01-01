@@ -4,7 +4,7 @@
 
 # KiloGram
 
-[![License](https://img.shields.io/github/license/n3vzery/kilogram?style=flat)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/n3vzery/kilogram/win.yml?style=flat&label=CI)](https://github.com/n3vzery/kilogram/actions/workflows/win.yml)
+[![License](https://img.shields.io/github/license/nevzery/kilogram?style=flat)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/nevzery/kilogram/win.yml?style=flat&label=CI)](https://github.com/nevzery/kilogram/actions/workflows/win.yml)
 
 KiloGram is a Telegram Desktop fork built on [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop). The current base is Telegram Desktop 7.5.4, with call controls, local chat tools, and a built-in WebSocket proxy added on top.
 
@@ -16,8 +16,8 @@ Release builds are published for Windows x64 and Linux x64. Versions use the Tel
 
 | Platform | File | Download |
 |----------|------|----------|
-| Windows x64 | `KiloGram.exe` | [Latest release](https://github.com/n3vzery/kilogram/releases/latest) |
-| Linux x64 | `KiloGram` | [Latest release](https://github.com/n3vzery/kilogram/releases/latest) |
+| Windows x64 | `KiloGram.exe` | [Latest release](https://github.com/nevzery/kilogram/releases/latest) |
+| Linux x64 | `KiloGram` | [Latest release](https://github.com/nevzery/kilogram/releases/latest) |
 
 On Windows, download `KiloGram.exe` and run it. On Linux, download `KiloGram`, mark it executable, and start it from its folder:
 
@@ -26,7 +26,7 @@ chmod +x ./KiloGram
 ./KiloGram
 ```
 
-KiloGram opens to the Telegram sign-in screen. The fork updater checks the [n3vzery/kilogram releases](https://github.com/n3vzery/kilogram/releases) on GitHub, so new `-kg<n>` builds show up in the app.
+KiloGram opens to the Telegram sign-in screen. The fork updater checks the [nevzery/kilogram releases](https://github.com/nevzery/kilogram/releases) on GitHub, so new `-kg<n>` builds show up in the app.
 
 ## Features
 
@@ -69,7 +69,7 @@ The first-run check for Russia reads the system locale and time zone only. It ru
 Clone with submodules, then follow the per-platform instructions in [docs](docs):
 
 ```bash
-git clone --recursive https://github.com/n3vzery/kilogram.git
+git clone --recursive https://github.com/nevzery/kilogram.git
 ```
 
 - Windows: [docs/building-win.md](docs/building-win.md)
@@ -80,7 +80,7 @@ Release builds are produced by GitHub Actions from version tags. The build is th
 
 ## Contributing
 
-Bug reports and suggestions go to [GitHub Issues](https://github.com/n3vzery/kilogram/issues). Pull requests are welcome; see [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) for the ground rules, and [AGENTS.md](AGENTS.md) for coding-agent instructions for this codebase.
+Bug reports and suggestions go to [GitHub Issues](https://github.com/nevzery/kilogram/issues). Pull requests are welcome; see [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) for the ground rules, and [AGENTS.md](AGENTS.md) for coding-agent instructions for this codebase.
 
 ## Support the project
 

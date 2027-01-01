@@ -661,8 +661,8 @@ void Call::setupOutgoingVideo() {
 				_videoCapture = _delegate->callGetVideoCapture(
 					_videoCaptureDeviceId,
 					_videoCaptureIsScreencast);
-				_videoCapture->setOutput(_videoOutgoing->sink());
 			}
+			_videoCapture->setOutput(_videoOutgoing->sink());
 			_videoCapture->setState(tgcalls::VideoState::Active);
 			if (_instance) {
 				_instance->setVideoCapture(_videoCapture);
@@ -681,8 +681,12 @@ void Call::setupOutgoingVideo() {
 	}) | rpl::on_next([=](Webrtc::DeviceResolvedId deviceId) {
 		const auto &id = deviceId.value;
 		_videoCaptureDeviceId = id;
-		if (_videoCapture) {
-			_videoCapture->switchToDevice(id.toStdString(), false);
+		if (const auto &camera = _videoCapture) {
+			camera->switchToDevice(id.toStdString(), false);
+			if (Platform::IsMac() && !isSharingCamera()) {
+				// Outlive the native disable it queues on macOS.
+				camera->withNativeImplementation([camera](void *) {});
+			}
 			if (_instance) {
 				_instance->sendVideoDeviceUpdated();
 			}
@@ -773,6 +777,9 @@ void Call::hangup(Data::GroupCall *migrateCall, const QString &migrateSlug) {
 	if (_ratingInPanel) {
 		finishRating();
 		return;
+	}
+	if (migrateCall && isSharingCamera()) {
+		_videoCapture = nullptr;
 	}
 	const auto state = _state.current();
 	if (state == State::Busy
@@ -1123,7 +1130,9 @@ void Call::confirmAcceptedCall(const MTPDphoneCallAccepted &call) {
 			return;
 		}
 
-		createAndStartController(call.vphone_call().c_phoneCall());
+		if (_state.current() == State::ExchangingKeys) {
+			createAndStartController(call.vphone_call().c_phoneCall());
+		}
 	}).fail([=](const MTP::Error &error) {
 		handleRequestError(error.type());
 	}).send();
@@ -1459,7 +1468,8 @@ void Call::setState(State state) {
 		&& state != State::Failed) {
 		return;
 	}
-	if (was == State::MigrationHangingUp
+	if ((was == State::MigrationHangingUp
+		|| (was == State::HangingUp && state != State::Busy))
 		&& state != State::Ended
 		&& state != State::Failed) {
 		return;
@@ -1541,8 +1551,12 @@ void Call::toggleCameraSharing(bool enabled) {
 	if (isSharingCamera() == enabled) {
 		return;
 	} else if (!enabled) {
-		if (_videoCapture) {
-			_videoCapture->setState(tgcalls::VideoState::Inactive);
+		if (const auto &camera = _videoCapture) {
+			camera->setState(tgcalls::VideoState::Inactive);
+			if (Platform::IsMac()) {
+				// Outlive the native disable it queues on macOS.
+				camera->withNativeImplementation([camera](void *) {});
+			}
 		}
 		_videoOutgoing->setState(Webrtc::VideoState::Inactive);
 		_videoCaptureDeviceId = QString();
@@ -1578,6 +1592,9 @@ void Call::toggleScreenSharing(
 			}
 			_videoOutgoing->setState(Webrtc::VideoState::Inactive);
 		}
+		if (_videoCaptureIsScreencast) {
+			_videoCapture = nullptr;
+		}
 		_videoCaptureDeviceId = QString();
 		_videoCaptureIsScreencast = false;
 		_screenWithAudio = false;
@@ -1590,6 +1607,14 @@ void Call::toggleScreenSharing(
 	_screenWithAudio = false;
 	stopScreenAudio();
 	toggleCameraSharing(false);
+	if (!_videoCaptureIsScreencast) {
+		if (const auto camera = _videoCapture) {
+			camera->setOutput(nullptr);
+			// Outlive the native disable it queues on macOS.
+			camera->withNativeImplementation([camera](void *) {});
+		}
+		_videoCapture = nullptr;
+	}
 	_videoCaptureIsScreencast = true;
 	_videoCaptureDeviceId = *uniqueId;
 	if (_videoCapture) {
@@ -1817,6 +1842,23 @@ void Call::destroyController() {
 	// The recorder stop may block, so release the engine first.
 	stopScreenAudio();
 	setSignalBarCount(kSignalBarFinished);
+
+	const auto current = Core::App().calls().currentCall();
+	if (current == this && state() == State::Busy) {
+		return;
+	}
+	++_screenToggleGeneration;
+	if (!_videoCapture
+		|| !isSharingCamera()
+		|| (current
+			&& (current != this)
+			&& (current->peekVideoCapture() == _videoCapture))) {
+		return;
+	}
+	const auto camera = _videoCapture;
+	_videoOutgoing->setState(Webrtc::VideoState::Inactive);
+	// Outlive the native disable it queues on macOS.
+	camera->withNativeImplementation([camera](void *) {});
 }
 
 void Call::setDeafened(bool deafened) {

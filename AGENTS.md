@@ -68,8 +68,8 @@ cmake --build "l:\Telegram\tx64\out" --config Debug --target Telegram
   it overwrites the version the tree was already configured with instead of
   being ignored. A value that disagrees with the configured tree then fails the
   regeneration, and the generated project keeps the source list it was last
-  generated with: newly added sources are never compiled — which surfaces later
-  as undefined-symbol link errors rather than as a configure error — and newly
+  generated with: newly added sources are never compiled - which surfaces later
+  as undefined-symbol link errors rather than as a configure error - and newly
   added `.style` modules leave the generated `style_*.h` includes stale.
 
 ### Linux
@@ -161,12 +161,13 @@ publication at a construction seam).
 - Never commit debugging machinery interleaved with working code in the same
   translation unit. A permanent helper belongs under `test/`; a temporary one
   is never retained.
-- Exceptions exist — a few `#ifdef _DEBUG` hooks are deliberately kept in
-  production files — but they are exceptions and each new one needs a solid,
+- Exceptions exist - a few `#ifdef _DEBUG` hooks are deliberately kept in
+  production files - but they are exceptions and each new one needs a solid,
   stated reason. "The test needed it" is not one.
 
 ## Text File Format
 
+- Preserve existing line endings.
 - On Windows, keep project text files with CRLF line endings.
 - Do not save source, header, build/config, style, or localization files as UTF-8 with BOM. Use UTF-8 without BOM.
 - When rewriting project text files for normalization, preserve file content otherwise and do not introduce a BOM.
@@ -174,7 +175,7 @@ publication at a construction seam).
 ## Commits
 
 - Subject: one concise, plain-language line summarizing the change, ~50-60 characters, matching the style of recent `git log` subjects. This is usually the entire message.
-- Add a short plain-language body only when the subject can't carry it (what was done, not the technical how) — a line or two at most.
+- Add a short plain-language body only when the subject can't carry it (what was done, not the technical how) - a line or two at most.
 - Never add a `Co-Authored-By:` line or any tool/assistant attribution trailer.
 
 ## Local Storage Serialization
@@ -239,7 +240,7 @@ Files under `Telegram/SourceFiles/ayu/` don't need the marker.
 namespace {
 ```
 
-**Style and formatting rules** are in `REVIEW.md` — see that file for empty-line-before-closing-brace, operator placement in multi-line expressions, if-with-initializer, and other mechanical style rules.
+**Style and formatting rules** are in `REVIEW.md` - see that file for empty-line-before-closing-brace, operator placement in multi-line expressions, if-with-initializer, and other mechanical style rules.
 
 **Never discard a result with a cast:** `static_cast<void>(...)` and `(void)expr` are banned; instead of silencing `[[nodiscard]]`, fix the design.
 
@@ -310,7 +311,7 @@ auto text = QStringLiteral("Settings");
 
 **Never use `Q_OS_LINUX` for platform checks in new code:**
 
-Telegram Desktop distinguishes at most three platforms: Windows / macOS / all-other. The "all-other" branch covers Linux, the BSD variants and more — and this is almost always the branch you want. `Q_OS_LINUX` narrows it to Linux alone, silently excluding the non-Linux Unix platforms, which is almost never intended. For the all-other branch use `!defined Q_OS_WIN && !defined Q_OS_MAC` at compile time, or its runtime equivalent `Platform::IsLinux()` — which, despite the name, means exactly `!defined Q_OS_WIN && !defined Q_OS_MAC` ("everything except Windows and macOS"), not Linux specifically:
+Telegram Desktop distinguishes at most three platforms: Windows / macOS / all-other. The "all-other" branch covers Linux, the BSD variants and more - and this is almost always the branch you want. `Q_OS_LINUX` narrows it to Linux alone, silently excluding the non-Linux Unix platforms, which is almost never intended. For the all-other branch use `!defined Q_OS_WIN && !defined Q_OS_MAC` at compile time, or its runtime equivalent `Platform::IsLinux()` - which, despite the name, means exactly `!defined Q_OS_WIN && !defined Q_OS_MAC` ("everything except Windows and macOS"), not Linux specifically:
 
 ```cpp
 // BAD - excludes FreeBSD and other non-Linux Unix:
@@ -329,7 +330,7 @@ if (Platform::IsLinux()) {
 }
 ```
 
-`Q_OS_LINUX` is only for the rare case where you genuinely want exactly Linux and not the other Unix-like systems — usually you don't. The few existing uses (`Telegram/SourceFiles/core/sandbox.cpp`, `Telegram/SourceFiles/platform/linux/specific_linux.cpp`) are such genuinely Linux-only code paths and stay as-is.
+`Q_OS_LINUX` is only for the rare case where you genuinely want exactly Linux and not the other Unix-like systems - usually you don't. The few existing uses (`Telegram/SourceFiles/core/sandbox.cpp`, `Telegram/SourceFiles/platform/linux/specific_linux.cpp`) are such genuinely Linux-only code paths and stay as-is.
 
 **Treat CMake `LINUX` as the all-other platform:**
 
@@ -483,16 +484,16 @@ api().request(MTPmethod(
 ```
 
 Accepted guards, in rough order of how often they are used: a raw pointer or
-`not_null` to any `QObject`-derived type — widgets, boxes, controllers — where the
+`not_null` to any `QObject`-derived type - widgets, boxes, controllers - where the
 `QPointer` is created on the spot, so passing `this` is the normal case; a raw
 pointer or `not_null` to a `base::has_weak_ptr` type; `QPointer`, `QWeakPointer`,
 `QSharedPointer`; `base::weak_ptr`, `base::weak_qptr`; `std::weak_ptr`,
 `std::shared_ptr`; and `base::binary_guard`.
 
 **2. Remember the `mtpRequestId` and cancel it.** Cancel when the result stops
-being relevant, and in the destructor. The request may never reach the server —
+being relevant, and in the destructor. The request may never reach the server -
 if it is still queued when cancelled, or connectivity dies first, it is simply
-dropped — so never use this when the call itself has to happen.
+dropped - so never use this when the call itself has to happen.
 
 ```cpp
 _requestId = api().request(MTPmethod(
@@ -527,7 +528,7 @@ _api.request(MTPmethod(
 ```
 
 Choosing between them: if the server must see the request, use (1). If it only
-matters while its owner is alive, use (3) — or (2) when a single request does not
+matters while its owner is alive, use (3) - or (2) when a single request does not
 justify a `Sender` member.
 
 ## UI Styling
@@ -623,6 +624,11 @@ void MyWidget::paintEvent(QPaintEvent *e) {
 }
 ```
 
+## Input Method Hints
+
+Set input method hints immediately after creating a field for typed
+content. Free text gets none.
+
 ## Localization
 
 ### String Definitions
@@ -670,12 +676,12 @@ auto filesTextProducer = tr::lng_files_selected(
 - Placeholders use `lt_tag_name, value` pattern
 - For `{count}`: immediate uses `int`, reactive uses `rpl::producer<float64>` with `| tr::to_count()`
 - Move producers with `std::move` when passing to placeholders
-- Rich text projectors — these `tr::` helpers serve double duty: as the **last argument** (projector) they set the return type to `TextWithEntities`, and as **placeholder values** they wrap individual substitutions in formatting. Always prefer them over `Ui::Text::Bold()`, `Ui::Text::RichLangValue`, etc. — see REVIEW.md for the full mapping.
-  - `tr::marked` — basic projection, converts `QString` to `TextWithEntities`
-  - `tr::rich` — interprets `**bold**`/`__italic__` markup in the string
-  - `tr::bold`, `tr::italic`, `tr::underline` — wrap text in that formatting
-  - `tr::link` — wrap as a clickable link
-  - `tr::url(u"https://..."_q)` — returns a projection that converts text to a link pointing to the given URL; can be passed to `rpl::map` or directly to a `tr::lng_...` call
+- Rich text projectors - these `tr::` helpers serve double duty: as the **last argument** (projector) they set the return type to `TextWithEntities`, and as **placeholder values** they wrap individual substitutions in formatting. Always prefer them over `Ui::Text::Bold()`, `Ui::Text::RichLangValue`, etc. - see REVIEW.md for the full mapping.
+  - `tr::marked` - basic projection, converts `QString` to `TextWithEntities`
+  - `tr::rich` - interprets `**bold**`/`__italic__` markup in the string
+  - `tr::bold`, `tr::italic`, `tr::underline` - wrap text in that formatting
+  - `tr::link` - wrap as a clickable link
+  - `tr::url(u"https://..."_q)` - returns a projection that converts text to a link pointing to the given URL; can be passed to `rpl::map` or directly to a `tr::lng_...` call
   ```cpp
   // As last argument (projector):
   auto title = tr::lng_export_progress_title(tr::now, tr::bold);
@@ -753,10 +759,10 @@ std::move(merged) | rpl::on_next([=](QString &&value) {
 }, lifetime);
 ```
 
-**Other pipeline starters** — besides `rpl::on_next`, there are:
-- `rpl::on_error([=](Error &&e) { ... }, lifetime)` — handle errors
-- `rpl::on_done([=] { ... }, lifetime)` — handle stream completion
-- `rpl::on_next_error_done(nextCb, errorCb, doneCb, lifetime)` — handle all three
+**Other pipeline starters** - besides `rpl::on_next`, there are:
+- `rpl::on_error([=](Error &&e) { ... }, lifetime)` - handle errors
+- `rpl::on_done([=] { ... }, lifetime)` - handle stream completion
+- `rpl::on_next_error_done(nextCb, errorCb, doneCb, lifetime)` - handle all three
 
 The `Error` template parameter defaults to `rpl::no_error`: `rpl::producer<Type, Error = no_error>`.
 
@@ -765,3 +771,12 @@ The `Error` template parameter defaults to `rpl::no_error`: `rpl::producer<Type,
 - Pass `rpl::lifetime` to `on_...` methods or store returned lifetime
 - Use `rpl::duplicate(producer)` to reuse a producer multiple times
 - Combined producers automatically unpack tuples in lambdas (works with `rpl::map`, `rpl::filter`, and `rpl::on_next`)
+
+### Per-subscription state
+
+`rpl::on_next` invokes a fresh handler copy per emission.
+Mutations of by-value captures do not persist.
+
+Store persistent state in `lifetime.make_state<T>()`, a `shared_ptr`,
+or the subscription owner. One-shot callbacks, including `rpl::take(1)`,
+may safely mutate captures.

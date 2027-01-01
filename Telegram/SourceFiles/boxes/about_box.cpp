@@ -31,8 +31,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "styles/style_premium.h"
 #include "styles/style_settings.h"
 
-#include <QtGui/QGuiApplication>
 #include <QtGui/QClipboard>
+#include <QtGui/QGuiApplication>
 
 // AyuGram includes
 #include "window/window_session_controller.h"
@@ -46,11 +46,11 @@ rpl::producer<TextWithEntities> Text() {
 		lt_gpl_link,
 		rpl::single(Ui::Text::Link(
 			"GNU AGPL",
-			"https://github.com/n3vzery/kilogram/blob/dev/LICENSE")),
+			"https://github.com/nevzery/kilogram/blob/dev/LICENSE")),
 		lt_github_link,
 		rpl::single(Ui::Text::Link(
 			"GitHub",
-			"https://github.com/n3vzery/kilogram")),
+			"https://github.com/nevzery/kilogram")),
 		tr::marked);
 }
 
@@ -95,7 +95,7 @@ void AboutBox(not_null<Ui::GenericBox*> box, Window::SessionController* controll
 		rpl::single(QString("GitHub")),
 		[box]
 		{
-			File::OpenUrl(u"https://github.com/n3vzery/kilogram"_q);
+			File::OpenUrl(u"https://github.com/nevzery/kilogram"_q);
 			box->closeBox();
 		});
 
