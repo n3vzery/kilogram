@@ -734,6 +734,10 @@ void ContactsBoxController::rebuildRows() {
 		return count;
 	};
 	appendList(session().data().contactsList());
+	refreshContactRows();
+}
+
+void ContactsBoxController::refreshContactRows() {
 	checkForEmptyRows();
 	sort();
 	delegate()->peerListRefreshRows();

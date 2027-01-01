@@ -159,7 +159,7 @@ void BuildLinks(SectionBuilder &builder) {
 		.label = rpl::single(QString("GitHub")),
 		.onClick = [=] {
 			QDesktopServices::openUrl(
-				QString("https://github.com/n3vzery/kilogram"));
+				QString("https://github.com/nevzery/kilogram"));
 		},
 	});
 	builder.addButton({
@@ -169,7 +169,7 @@ void BuildLinks(SectionBuilder &builder) {
 		.label = rpl::single(QString("Issues")),
 		.onClick = [=] {
 			QDesktopServices::openUrl(
-				QString("https://github.com/n3vzery/kilogram/issues"));
+				QString("https://github.com/nevzery/kilogram/issues"));
 		},
 	});
 	builder.addButton({
@@ -179,7 +179,7 @@ void BuildLinks(SectionBuilder &builder) {
 		.label = rpl::single(QString("Crowdin")),
 		.onClick = [=] {
 			QDesktopServices::openUrl(
-				QString("https://github.com/n3vzery/kilogram"));
+				QString("https://github.com/nevzery/kilogram"));
 		},
 	});
 	builder.addButton({
@@ -189,7 +189,7 @@ void BuildLinks(SectionBuilder &builder) {
 		.label = rpl::single(QString("Releases")),
 		.onClick = [=] {
 			QDesktopServices::openUrl(
-				QString("https://github.com/n3vzery/kilogram/releases"));
+				QString("https://github.com/nevzery/kilogram/releases"));
 		},
 	});
 
