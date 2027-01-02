@@ -1,7 +1,13 @@
 workflow: Windows. ref: refs/pull/5/merge sha: b4c53772483c317df311755fde263c9080628438 run: 53216400924
 === first errors ===
 24:-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
-3639:CMake Error: Generator: build tool execution failed, command was: C:/Program Files/Microsoft Visual Studio/18/Enterprise/MSBuild/Current/Bin/amd64/MSBuild.exe ALL_BUILD.vcxproj /p:Configuration=Release /p:Platform=x64 /p:VisualStudioVersion=18.0 /m:2 /v:m
+3641:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\window\window_main_menu.cpp(1277,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3647:C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\wallet\wallet_content.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\wallet_content.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3648:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\details\callable.h(42,26): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3651:C:\Users\runneradmin\TBuild\kilogram\out\Telegram\gen\lang_auto_keys.h(8744,91): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3656:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3339,5): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3659:C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\vector(1748,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+3662:C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(83,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
 === log lines 1-144 ===
 The --warn-uninitialized option is deprecated.  Use -Wuninitialized instead.
 The error=dev option is deprecated.  Use -Werror=author instead.
@@ -63,19 +69,19 @@ Feeds used:
 
 
 Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.1901.177' with respect to project 'C:\Users\runneradmin\TBuild\kilogram\out\packages', targeting 'Any,Version=v0.0'
-Gathering dependency information took 442 ms
+Gathering dependency information took 335 ms
 Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.1901.177' with DependencyBehavior 'Lowest'
 Resolving dependency information took 0 ms
 Resolving actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Resolved actions to install package 'Microsoft.Web.WebView2.1.0.1901.177'
 Retrieving package 'Microsoft.Web.WebView2 1.0.1901.177' from 'nuget.org'.
   GET https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg
-  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 12ms
+  OK https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.1901.177/microsoft.web.webview2.1.0.1901.177.nupkg 4ms
 Installed Microsoft.Web.WebView2 1.0.1901.177 from https://api.nuget.org/v3/index.json to C:\Users\runneradmin\.nuget\packages\microsoft.web.webview2\1.0.1901.177 with content hash uvVpS0zoIBlmGzNBqtDNhJLvc4z5raFLFmXsLaAVKkxpRMiehOxUtjwvsZX/1Pv6M/N6xkIt/PnM0NdTHlOQoQ==.
 Adding package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Added package 'Microsoft.Web.WebView2.1.0.1901.177' to folder 'C:\Users\runneradmin\TBuild\kilogram\out\packages'
 Successfully installed 'Microsoft.Web.WebView2 1.0.1901.177' to C:\Users\runneradmin\TBuild\kilogram\out\packages
-Executing nuget actions took 1.51 sec
+Executing nuget actions took 1.6 sec
 -- Looking for include file endian.h
 -- Looking for include file endian.h - not found
 -- Looking for include file err.h
@@ -120,8 +126,8 @@ Executing nuget actions took 1.51 sec
 -- Looking for timingsafe_bcmp - not found
 -- QSB: found C:/Users/runneradmin/TBuild/Libraries/win64/Qt-6.12.1/bin/qsb.exe, will compile C:/Users/runneradmin/TBuild/kilogram/Telegram/shaders/*.vert/*.frag/*.comp
 -- Models: will bake C:/Users/runneradmin/TBuild/kilogram/Telegram/Resources/art/**/*.obj -> .binobj
--- Configuring done (33.5s)
--- Generating done (2.6s)
+-- Configuring done (31.9s)
+-- Generating done (3.1s)
 -- Build files have been written to: C:/Users/runneradmin/TBuild/kilogram/out
 MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
@@ -136,10 +142,9 @@ MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/CMakeLists.txt
   win_directx_helper.cpp
   win_directx_helper.vcxproj -> C:\Users\runneradmin\TBuild\kilogram\out\cmake\win_directx_helper\Release\win_directx_helper.lib
-  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/cmake/external/qt/qt_static_plugins/kimageformats/CMakeLists.txt
+  Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/lib_crl/CMakeLists.txt
   Building Custom Rule C:/Users/runneradmin/TBuild/kilogram/Telegram/codegen/codegen/common/CMakeLists.txt
-  init.cpp
   basic_tokenized_file.cpp
   checked_utf8_string.cpp
   clean_file.cpp
@@ -147,38 +152,8 @@ MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
   crl_common_fp_exceptions.cpp
   crl_common_list.cpp
   crl_common_on_main.cpp
+  crl_common_queue.cpp
 === last 60 lines ===
-  wallet_onramp.cpp
-  wallet_own_card.cpp
-  wallet_palette.cpp
-  wallet_panel.cpp
-  wallet_phrase_shares.cpp
-  wallet_rates.cpp
-  wallet_row_address_chips.cpp
-  wallet_send_preparation.cpp
-  wallet_session.cpp
-  wallet_session_deposit.cpp
-  wallet_session_gift_moves.cpp
-  wallet_session_onchain_gifts.cpp
-  wallet_session_served.cpp
-  wallet_session_staking.cpp
-  wallet_session_username_payments.cpp
-  wallet_session_waits.cpp
-  wallet_staking.cpp
-  wallet_staking_amount.cpp
-  wallet_stream.cpp
-  wallet_ton_connect.cpp
-  wallet_ton_connect_bot.cpp
-  wallet_ton_connect_box.cpp
-  wallet_ton_connect_claims.cpp
-  wallet_ton_connect_emulation.cpp
-  wallet_ton_connect_link.cpp
-  wallet_ton_connect_login.cpp
-  wallet_ton_connect_request.cpp
-  wallet_ton_connect_request_box.cpp
-  wallet_transfer_messages.cpp
-  wallet_transfer_store.cpp
-  wallet_unlock.cpp
   wallet_user_addresses.cpp
   wallet_vault.cpp
   wallet_window_transition.cpp
@@ -204,7 +179,38 @@ MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
   window_main_menu.cpp
   window_main_menu_helpers.cpp
   window_media_preview.cpp
-
-Process is terminated due to StackOverflowException.
-Stack overflow
-CMake Error: Generator: build tool execution failed, command was: C:/Program Files/Microsoft Visual Studio/18/Enterprise/MSBuild/Current/Bin/amd64/MSBuild.exe ALL_BUILD.vcxproj /p:Configuration=Release /p:Platform=x64 /p:VisualStudioVersion=18.0 /m:2 /v:m
+  window_moderation_undo.cpp
+  window_no_paid_token.cpp
+  window_peer_menu.cpp
+  window_peer_menu_contact.cpp
+  window_restore_shell.cpp
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\window\window_main_menu.cpp(1277,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/window_main_menu.cpp')
+  
+  window_saved_windows.cpp
+  window_separate_id.cpp
+  window_session_media.cpp
+C:\Users\runneradmin\TBuild\kilogram\Telegram\SourceFiles\wallet\wallet_content.cpp(1,1): error C1085: Cannot write compiler generated file: 'C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.dir\Release\wallet_content.obj': No space left on device [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\details\callable.h(42,26): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/window_saved_windows.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\out\Telegram\gen\lang_auto_keys.h(8744,91): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/session/window_session_media.cpp')
+  
+  window_session_controller.cpp
+  window_session_controller_bot_forum.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\memory(3339,5): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/window_session_controller.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.44.35207\include\vector(1748,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/window_session_controller_bot_forum.cpp')
+  
+C:\Users\runneradmin\TBuild\kilogram\Telegram\lib_rpl\rpl\producer.h(83,1): error C1060: compiler is out of heap space [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
+  (compiling source file '../../Telegram/SourceFiles/window/window_peer_menu.cpp')
+  
+  window_session_controller_contact.cpp
+  window_session_controller_forward.cpp
+  window_setup_email.cpp
+  window_text_drop.cpp
+  window_undo_toast.cpp
+cl : command line  error D8040: error creating or communicating with child process [C:\Users\runneradmin\TBuild\kilogram\out\Telegram\Telegram.vcxproj]
